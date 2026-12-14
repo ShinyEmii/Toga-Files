@@ -9,15 +9,15 @@ Licensee Version: 34
 Total Header Size: 0x00014cbd Bytes
 Folder Name: "None"
 Package Flags: 0x0288028d
-Name Count: 718 Name Offset: 0x000003b9
-Export Count: 636 Export Offset: 0x00005bca
-Import Count: 104 Import Offset: 0x0000506a
-Depends Offset: 0x00010eaa
-Import Export Guids Offset: 0x00010eaa
+Name Count: 718 Name Offset: 0x000003c5
+Export Count: 636 Export Offset: 0x00005bd6
+Import Count: 104 Import Offset: 0x00005076
+Depends Offset: 0x00010eb6
+Import Export Guids Offset: 0x00010eb6
 Import Guids Count: 0
 Export Guids Count: 0
 Thumbnail Table Offset: 0x00000000
-GUID: 0x41860152 0x4ffda66e 0x1623aeb8 0xce0e95f2
+GUID: 0xfb6c7648 0x4c91117c 0x16d5d9bf 0xf6108478
 Generations:
 [0]
 	Export Count: 582
@@ -259,6 +259,10 @@ Generations:
 	Export Count: 636
 	Name Count: 718
 	Net Object Count: 0
+[60]
+	Export Count: 636
+	Name Count: 718
+	Net Object Count: 0
 Engine Version: 10897
 Cooked Content Version: 136
 Compression: ZLIB
@@ -269,6 +273,13 @@ Additional Packages To Cook:
 	Empty
 Texture Allocations Texture Types:
 [0]
+	Resolution: [32 x 32]
+	Num Mips: 6
+	Format: A8R8G8B8
+	Flags: 1
+	Exports:
+		[0] Texture2D boost_zti.FX_Parents_Textures.BoostShape_RGB
+[1]
 	Resolution: [64 x 64]
 	Num Mips: 7
 	Format: DXT1
@@ -277,41 +288,34 @@ Texture Allocations Texture Types:
 		[0] Texture2D Textures.Clouds_RGB_Soft_T
 		[1] Texture2D Textures.ZTI_Trail_RGB_FB_T
 		[2] Texture2D boost_zti.LensFlares_Textures.DirtyLens_Pack
-[1]
+[2]
 	Resolution: [64 x 32]
 	Num Mips: 7
 	Format: DXT1
 	Flags: 1
 	Exports:
 		[0] Texture2D Textures.Time_Mask_T
-[2]
-	Resolution: [32 x 32]
-	Num Mips: 6
-	Format: A8R8G8B8
-	Flags: 1
-	Exports:
-		[0] Texture2D boost_zti.FX_Parents_Textures.BoostShape_RGB
-Test Data Size: 0x00003da3
+Test Data Size: 0x00003d97
 Compressed Chunk Info:
 	Offset: 0x00010af1
 	[0]
-		Uncompressed Offset: 0x0000000000010eaa
+		Uncompressed Offset: 0x0000000000010eb6
 		Uncompressed Size: 0x00020326
 		Compressed Offset: 0x0000000000014cbd
 		Compressed Size: 0x0000436e
 	[1]
-		Uncompressed Offset: 0x00000000000311d0
+		Uncompressed Offset: 0x00000000000311dc
 		Uncompressed Size: 0x00000056
 		Compressed Offset: 0x000000000001902b
 		Compressed Size: 0x00000053
 	[2]
-		Uncompressed Offset: 0x0000000000031226
+		Uncompressed Offset: 0x0000000000031232
 		Uncompressed Size: 0x0000028f
 		Compressed Offset: 0x000000000001907e
 		Compressed Size: 0x000000c2
-Last Block Size: 0x00000004
-Base Header Size: 0x000003b9
-Encrypted Header Size: 0x00014900
+Last Block Size: 0x00000008
+Base Header Size: 0x000003c5
+Encrypted Header Size: 0x000148f0
 
 AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 
@@ -1048,7 +1052,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: AkBank
 	Outer: SFX_Car_Boost
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x0000000000010eaa with 0x0000000c Bytes
+	Serialized data: at 0x0000000000010eb6 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 2]
 	Full Name: AkPlaySoundComponent FX.ZTI_Painted_FXActor.AkPlaySoundComponent_0
@@ -1056,7 +1060,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: AkPlaySoundComponent
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000400
-	Serialized data: at 0x0000000000010ec2 with 0x00000071 Bytes
+	Serialized data: at 0x0000000000010ece with 0x00000071 Bytes
 	Export Flags: 0x00000001
 [Export 3]
 	Full Name: AkSoundCue boost_zti.SFX_Car_Boost.Boost_ZagToys_Loop
@@ -1064,7 +1068,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: AkSoundCue
 	Outer: SFX_Car_Boost
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x0000000000010f33 with 0x00000090 Bytes
+	Serialized data: at 0x0000000000010f3f with 0x00000090 Bytes
 	Export Flags: 0x00000001
 [Export 4]
 	Full Name: AkSoundCue boost_zti.SFX_UI_Boost.UI_BoostFail
@@ -1072,7 +1076,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: AkSoundCue
 	Outer: SFX_UI_Boost
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x00000000000311d0 with 0x00000056 Bytes
+	Serialized data: at 0x00000000000311dc with 0x00000056 Bytes
 	Export Flags: 0x00000001
 [Export 9]
 	Full Name: DistributionFloatConstant FX.ZTI_Painted_FXActor.DistributionFloatConstant_1145
@@ -1080,7 +1084,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatConstant
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x0000000000011019 with 0x0000002c Bytes
+	Serialized data: at 0x0000000000011025 with 0x0000002c Bytes
 	Export Flags: 0x00000001
 [Export 10]
 	Full Name: DistributionFloatConstant FX.ZTI_Painted_FXActor.DistributionFloatConstant_3
@@ -1088,7 +1092,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatConstant
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x0000000000011045 with 0x0000002c Bytes
+	Serialized data: at 0x0000000000011051 with 0x0000002c Bytes
 	Export Flags: 0x00000001
 [Export 11]
 	Full Name: DistributionFloatConstantCurve FX.ZTI_Painted_FXActor.DistributionFloatConstantCurve_0
@@ -1096,7 +1100,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatConstantCurve
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x0000000000011071 with 0x000002dc Bytes
+	Serialized data: at 0x000000000001107d with 0x000002dc Bytes
 	Export Flags: 0x00000001
 [Export 12]
 	Full Name: DistributionFloatConstantCurve FX.ZTI_Painted_FXActor.DistributionFloatConstantCurve_1
@@ -1104,7 +1108,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatConstantCurve
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x000000000001134d with 0x000003b4 Bytes
+	Serialized data: at 0x0000000000011359 with 0x000003b4 Bytes
 	Export Flags: 0x00000001
 [Export 13]
 	Full Name: DistributionFloatConstantCurve FX.ZTI_Painted_FXActor.DistributionFloatConstantCurve_115
@@ -1112,7 +1116,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatConstantCurve
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x0000000000011701 with 0x00000204 Bytes
+	Serialized data: at 0x000000000001170d with 0x00000204 Bytes
 	Export Flags: 0x00000001
 [Export 14]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_1.DistributionFloatParticleParameter_18
@@ -1120,7 +1124,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_1
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011905 with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011911 with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 15]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_10.DistributionFloatParticleParameter_18
@@ -1128,7 +1132,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_10
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000119ca with 0x000000c5 Bytes
+	Serialized data: at 0x00000000000119d6 with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 16]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_11.DistributionFloatParticleParameter_18
@@ -1136,7 +1140,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_11
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011a8f with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011a9b with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 17]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_3.DistributionFloatParticleParameter_18
@@ -1144,7 +1148,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_3
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011b54 with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011b60 with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 18]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_4.DistributionFloatParticleParameter_18
@@ -1152,7 +1156,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_4
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011c19 with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011c25 with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 19]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_5.DistributionFloatParticleParameter_18
@@ -1160,7 +1164,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_5
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011cde with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011cea with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 20]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_6.DistributionFloatParticleParameter_18
@@ -1168,7 +1172,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_6
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011da3 with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011daf with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 21]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_7.DistributionFloatParticleParameter_18
@@ -1176,7 +1180,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_7
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011e68 with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011e74 with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 22]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_8.DistributionFloatParticleParameter_18
@@ -1184,7 +1188,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_8
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011f2d with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011f39 with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 23]
 	Full Name: DistributionFloatParticleParameter FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_9.DistributionFloatParticleParameter_18
@@ -1192,7 +1196,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionFloatParticleParameter
 	Outer: ParticleModuleSpawnPerUnit_9
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000011ff2 with 0x000000c5 Bytes
+	Serialized data: at 0x0000000000011ffe with 0x000000c5 Bytes
 	Export Flags: 0x00000001
 [Export 24]
 	Full Name: DistributionVectorConstant FX.ZTI_Painted_FXActor.DistributionVectorConstant_1
@@ -1200,7 +1204,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorConstant
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x00000000000120b7 with 0x0000003c Bytes
+	Serialized data: at 0x00000000000120c3 with 0x0000003c Bytes
 	Export Flags: 0x00000001
 [Export 25]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_0.DistributionVectorParticleParameter_1
@@ -1208,7 +1212,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_0
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000120f3 with 0x000000ed Bytes
+	Serialized data: at 0x00000000000120ff with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 26]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_1.DistributionVectorParticleParameter_2
@@ -1216,7 +1220,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_1
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000121e0 with 0x000000ed Bytes
+	Serialized data: at 0x00000000000121ec with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 27]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_13.DistributionVectorParticleParameter_3
@@ -1224,7 +1228,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_13
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000122cd with 0x000000ed Bytes
+	Serialized data: at 0x00000000000122d9 with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 28]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_14.DistributionVectorParticleParameter_2
@@ -1232,7 +1236,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_14
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000123ba with 0x000000ed Bytes
+	Serialized data: at 0x00000000000123c6 with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 29]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_15.DistributionVectorParticleParameter_2
@@ -1240,7 +1244,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_15
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000124a7 with 0x000000ed Bytes
+	Serialized data: at 0x00000000000124b3 with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 30]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_17.DistributionVectorParticleParameter_3
@@ -1248,7 +1252,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_17
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000012594 with 0x000000ed Bytes
+	Serialized data: at 0x00000000000125a0 with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 31]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_5.DistributionVectorParticleParameter_0
@@ -1256,7 +1260,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_5
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000012681 with 0x000000ed Bytes
+	Serialized data: at 0x000000000001268d with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 32]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_6.DistributionVectorParticleParameter_0
@@ -1264,7 +1268,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_6
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001276e with 0x000000ed Bytes
+	Serialized data: at 0x000000000001277a with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 33]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleColor_9.DistributionVectorParticleParameter_2
@@ -1272,7 +1276,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleColor_9
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001285b with 0x000000ed Bytes
+	Serialized data: at 0x0000000000012867 with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 34]
 	Full Name: DistributionVectorParticleParameter FX.Boost_Painted_PS.ParticleModuleSize_9.DistributionVectorParticleParameter_1
@@ -1280,7 +1284,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: DistributionVectorParticleParameter
 	Outer: ParticleModuleSize_9
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000012948 with 0x000000ed Bytes
+	Serialized data: at 0x0000000000012954 with 0x000000ed Bytes
 	Export Flags: 0x00000001
 [Export 35]
 	Full Name: ForceFeedbackWaveform FX.BoostActivated_FF
@@ -1288,7 +1292,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ForceFeedbackWaveform
 	Outer: FX
 	Object Flags: 0x000f000502000400
-	Serialized data: at 0x0000000000012a35 with 0x00000170 Bytes
+	Serialized data: at 0x0000000000012a41 with 0x00000170 Bytes
 	Export Flags: 0x00000001
 [Export 36]
 	Full Name: ForceFeedbackWaveform FX.ForceFeedback
@@ -1296,7 +1300,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ForceFeedbackWaveform
 	Outer: FX
 	Object Flags: 0x000f000502000400
-	Serialized data: at 0x0000000000012ba5 with 0x00000189 Bytes
+	Serialized data: at 0x0000000000012bb1 with 0x00000189 Bytes
 	Export Flags: 0x00000001
 [Export 37]
 	Full Name: FXActor_Boost_TA FX.ZTI_Painted_FXActor
@@ -1304,7 +1308,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: FXActor_Boost_TA
 	Outer: FX
 	Object Flags: 0x000f000502000400
-	Serialized data: at 0x0000000000012d2e with 0x0000124c Bytes
+	Serialized data: at 0x0000000000012d3a with 0x0000124c Bytes
 	Export Flags: 0x00000001
 [Export 38]
 	Full Name: FXActor_Boost_TA boost_zti.BoostBase.FXActor
@@ -1312,7 +1316,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: FXActor_Boost_TA
 	Outer: BoostBase
 	Object Flags: 0x000f000502000400
-	Serialized data: at 0x0000000000013f7a with 0x000006be Bytes
+	Serialized data: at 0x0000000000013f86 with 0x000006be Bytes
 	Export Flags: 0x00000001
 [Export 39]
 	Full Name: FXTrait_BoostParticle_TA FX.ZTI_Painted_FXActor.FXTrait_BoostParticle_TA_1057
@@ -1320,7 +1324,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: FXTrait_BoostParticle_TA
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000000
-	Serialized data: at 0x0000000000014638 with 0x0000000c Bytes
+	Serialized data: at 0x0000000000014644 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 40]
 	Full Name: FXTrait_BoostParticle_TA FX.ZTI_Painted_FXActor.FXTrait_BoostParticle_TA_1058
@@ -1328,7 +1332,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: FXTrait_BoostParticle_TA
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000000
-	Serialized data: at 0x0000000000014644 with 0x0000000c Bytes
+	Serialized data: at 0x0000000000014650 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 41]
 	Full Name: FXTrait_BoostParticle_TA FX.ZTI_Painted_FXActor.FXTrait_BoostParticle_TA_1059
@@ -1336,7 +1340,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: FXTrait_BoostParticle_TA
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000000
-	Serialized data: at 0x0000000000014650 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001465c with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 42]
 	Full Name: LensFlare boost_zti.boost_zti.BoostFlare_LF
@@ -1344,7 +1348,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: LensFlare
 	Outer: boost_zti
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001465c with 0x00001371 Bytes
+	Serialized data: at 0x0000000000014668 with 0x00001371 Bytes
 	Export Flags: 0x00000001
 [Export 43]
 	Full Name: LensFlareComponent FX.ZTI_Painted_FXActor.LensFlareComponent_0
@@ -1352,7 +1356,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: LensFlareComponent
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000400
-	Serialized data: at 0x00000000000159cd with 0x000000c0 Bytes
+	Serialized data: at 0x00000000000159d9 with 0x000000c0 Bytes
 	Export Flags: 0x00000001
 [Export 44]
 	Full Name: Material Materials.BoostCone_Add_Master_Mat
@@ -1360,7 +1364,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000015a8d with 0x000003d5 Bytes
+	Serialized data: at 0x0000000000015a99 with 0x000003d5 Bytes
 	Export Flags: 0x00000001
 [Export 45]
 	Full Name: Material Materials.BaseFire_MAT
@@ -1368,7 +1372,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000015e62 with 0x00000286 Bytes
+	Serialized data: at 0x0000000000015e6e with 0x00000286 Bytes
 	Export Flags: 0x00000001
 [Export 46]
 	Full Name: Material Materials.BaseRing_Mesh_02_MAT
@@ -1376,7 +1380,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x00000000000160e8 with 0x0000035d Bytes
+	Serialized data: at 0x00000000000160f4 with 0x0000035d Bytes
 	Export Flags: 0x00000001
 [Export 47]
 	Full Name: Material Materials.Lightning_Master_Mat
@@ -1384,7 +1388,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000016445 with 0x0000034f Bytes
+	Serialized data: at 0x0000000000016451 with 0x0000034f Bytes
 	Export Flags: 0x00000001
 [Export 48]
 	Full Name: Material Materials.LightningGlow_Mat
@@ -1392,7 +1396,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000016794 with 0x000001df Bytes
+	Serialized data: at 0x00000000000167a0 with 0x000001df Bytes
 	Export Flags: 0x00000001
 [Export 49]
 	Full Name: Material Materials.LightningTrail_Bend_Master_V_Mat
@@ -1400,7 +1404,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000016973 with 0x00000385 Bytes
+	Serialized data: at 0x000000000001697f with 0x00000385 Bytes
 	Export Flags: 0x00000001
 [Export 50]
 	Full Name: Material Materials.VertexColorCone_Lightning_P_MAT
@@ -1408,7 +1412,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000016cf8 with 0x0000040c Bytes
+	Serialized data: at 0x0000000000016d04 with 0x0000040c Bytes
 	Export Flags: 0x00000001
 [Export 51]
 	Full Name: Material Materials.DustyFlare_Mat
@@ -1416,7 +1420,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000017104 with 0x00000283 Bytes
+	Serialized data: at 0x0000000000017110 with 0x00000283 Bytes
 	Export Flags: 0x00000001
 [Export 53]
 	Full Name: MaterialExpressionScalarParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionScalarParameter_1
@@ -1424,7 +1428,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017387 with 0x000000cc Bytes
+	Serialized data: at 0x0000000000017393 with 0x000000cc Bytes
 	Export Flags: 0x00000001
 [Export 54]
 	Full Name: MaterialExpressionScalarParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionScalarParameter_10
@@ -1432,7 +1436,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017453 with 0x00000094 Bytes
+	Serialized data: at 0x000000000001745f with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 55]
 	Full Name: MaterialExpressionScalarParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionScalarParameter_11
@@ -1440,7 +1444,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000174e7 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000174f3 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 56]
 	Full Name: MaterialExpressionScalarParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionScalarParameter_13
@@ -1448,7 +1452,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001757b with 0x000000b6 Bytes
+	Serialized data: at 0x0000000000017587 with 0x000000b6 Bytes
 	Export Flags: 0x00000001
 [Export 57]
 	Full Name: MaterialExpressionScalarParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionScalarParameter_3
@@ -1456,7 +1460,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017631 with 0x00000094 Bytes
+	Serialized data: at 0x000000000001763d with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 58]
 	Full Name: MaterialExpressionScalarParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionScalarParameter_8
@@ -1464,7 +1468,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000176c5 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000176d1 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 59]
 	Full Name: MaterialExpressionScalarParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionScalarParameter_9
@@ -1472,7 +1476,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017759 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000017765 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 60]
 	Full Name: MaterialExpressionScalarParameter Materials.BaseFire_MAT.MaterialExpressionScalarParameter_14
@@ -1480,7 +1484,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BaseFire_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000177ed with 0x000000b4 Bytes
+	Serialized data: at 0x00000000000177f9 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 61]
 	Full Name: MaterialExpressionScalarParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionScalarParameter_1
@@ -1488,7 +1492,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000178a1 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000178ad with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 62]
 	Full Name: MaterialExpressionScalarParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionScalarParameter_14
@@ -1496,7 +1500,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017935 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000017941 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 63]
 	Full Name: MaterialExpressionScalarParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionScalarParameter_4
@@ -1504,7 +1508,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000179e9 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000179f5 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 64]
 	Full Name: MaterialExpressionScalarParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionScalarParameter_5
@@ -1512,7 +1516,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017a7d with 0x00000094 Bytes
+	Serialized data: at 0x0000000000017a89 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 65]
 	Full Name: MaterialExpressionScalarParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionScalarParameter_6
@@ -1520,7 +1524,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017b11 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000017b1d with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 66]
 	Full Name: MaterialExpressionScalarParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionScalarParameter_7
@@ -1528,7 +1532,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017ba5 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000017bb1 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 67]
 	Full Name: MaterialExpressionScalarParameter Materials.Lightning_Master_Mat.MaterialExpressionScalarParameter_1
@@ -1536,7 +1540,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017c39 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000017c45 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 68]
 	Full Name: MaterialExpressionScalarParameter Materials.Lightning_Master_Mat.MaterialExpressionScalarParameter_15
@@ -1544,7 +1548,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017ced with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000017cf9 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 69]
 	Full Name: MaterialExpressionScalarParameter Materials.Lightning_Master_Mat.MaterialExpressionScalarParameter_16
@@ -1552,7 +1556,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017da1 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000017dad with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 70]
 	Full Name: MaterialExpressionScalarParameter Materials.Lightning_Master_Mat.MaterialExpressionScalarParameter_17
@@ -1560,7 +1564,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017e55 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000017e61 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 71]
 	Full Name: MaterialExpressionScalarParameter Materials.Lightning_Master_Mat.MaterialExpressionScalarParameter_2
@@ -1568,7 +1572,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017f09 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000017f15 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 72]
 	Full Name: MaterialExpressionScalarParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionScalarParameter_1
@@ -1576,7 +1580,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000017fbd with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000017fc9 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 73]
 	Full Name: MaterialExpressionScalarParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionScalarParameter_15
@@ -1584,7 +1588,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018071 with 0x000000b4 Bytes
+	Serialized data: at 0x000000000001807d with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 74]
 	Full Name: MaterialExpressionScalarParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionScalarParameter_16
@@ -1592,7 +1596,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018125 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000018131 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 75]
 	Full Name: MaterialExpressionScalarParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionScalarParameter_17
@@ -1600,7 +1604,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000181d9 with 0x000000b4 Bytes
+	Serialized data: at 0x00000000000181e5 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 76]
 	Full Name: MaterialExpressionScalarParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionScalarParameter_2
@@ -1608,7 +1612,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001828d with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000018299 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 77]
 	Full Name: MaterialExpressionScalarParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionScalarParameter_3
@@ -1616,7 +1620,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018341 with 0x000000b4 Bytes
+	Serialized data: at 0x000000000001834d with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 78]
 	Full Name: MaterialExpressionScalarParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionScalarParameter_5
@@ -1624,7 +1628,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000183f5 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000018401 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 79]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_0
@@ -1632,7 +1636,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000184a9 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000184b5 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 80]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_1
@@ -1640,7 +1644,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001853d with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018549 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 81]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_10
@@ -1648,7 +1652,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000185d1 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000185dd with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 82]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_11
@@ -1656,7 +1660,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018665 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018671 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 83]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_14
@@ -1664,7 +1668,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000186f9 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018705 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 84]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_15
@@ -1672,7 +1676,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001878d with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018799 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 85]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_2
@@ -1680,7 +1684,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018821 with 0x00000094 Bytes
+	Serialized data: at 0x000000000001882d with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 86]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_3
@@ -1688,7 +1692,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000188b5 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000188c1 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 87]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_4
@@ -1696,7 +1700,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018949 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018955 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 88]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_5
@@ -1704,7 +1708,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000189dd with 0x00000094 Bytes
+	Serialized data: at 0x00000000000189e9 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 89]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_6
@@ -1712,7 +1716,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018a71 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018a7d with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 90]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_7
@@ -1720,7 +1724,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018b05 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018b11 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 91]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_8
@@ -1728,7 +1732,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018b99 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000018ba5 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 92]
 	Full Name: MaterialExpressionScalarParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionScalarParameter_9
@@ -1736,7 +1740,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018c2d with 0x00000078 Bytes
+	Serialized data: at 0x0000000000018c39 with 0x00000078 Bytes
 	Export Flags: 0x00000001
 [Export 105]
 	Full Name: MaterialExpressionStaticComponentMaskParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticComponentMaskParameter_0
@@ -1744,7 +1748,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticComponentMaskParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018ca5 with 0x00000165 Bytes
+	Serialized data: at 0x0000000000018cb1 with 0x00000165 Bytes
 	Export Flags: 0x00000001
 [Export 106]
 	Full Name: MaterialExpressionStaticComponentMaskParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticComponentMaskParameter_2
@@ -1752,7 +1756,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticComponentMaskParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018e0a with 0x00000165 Bytes
+	Serialized data: at 0x0000000000018e16 with 0x00000165 Bytes
 	Export Flags: 0x00000001
 [Export 107]
 	Full Name: MaterialExpressionStaticComponentMaskParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticComponentMaskParameter_4
@@ -1760,7 +1764,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticComponentMaskParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000018f6f with 0x00000165 Bytes
+	Serialized data: at 0x0000000000018f7b with 0x00000165 Bytes
 	Export Flags: 0x00000001
 [Export 108]
 	Full Name: MaterialExpressionStaticComponentMaskParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticComponentMaskParameter_0
@@ -1768,7 +1772,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticComponentMaskParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000190d4 with 0x00000165 Bytes
+	Serialized data: at 0x00000000000190e0 with 0x00000165 Bytes
 	Export Flags: 0x00000001
 [Export 109]
 	Full Name: MaterialExpressionStaticComponentMaskParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticComponentMaskParameter_2
@@ -1776,7 +1780,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticComponentMaskParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019239 with 0x00000165 Bytes
+	Serialized data: at 0x0000000000019245 with 0x00000165 Bytes
 	Export Flags: 0x00000001
 [Export 110]
 	Full Name: MaterialExpressionStaticComponentMaskParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticComponentMaskParameter_4
@@ -1784,7 +1788,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticComponentMaskParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001939e with 0x00000165 Bytes
+	Serialized data: at 0x00000000000193aa with 0x00000165 Bytes
 	Export Flags: 0x00000001
 [Export 111]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_0
@@ -1792,7 +1796,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019503 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001950f with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 112]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_1
@@ -1800,7 +1804,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019623 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001962f with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 113]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_12
@@ -1808,7 +1812,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019743 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001974f with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 114]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_13
@@ -1816,7 +1820,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019863 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001986f with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 115]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_2
@@ -1824,7 +1828,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019983 with 0x00000139 Bytes
+	Serialized data: at 0x000000000001998f with 0x00000139 Bytes
 	Export Flags: 0x00000001
 [Export 116]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_3
@@ -1832,7 +1836,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019abc with 0x00000139 Bytes
+	Serialized data: at 0x0000000000019ac8 with 0x00000139 Bytes
 	Export Flags: 0x00000001
 [Export 117]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_4
@@ -1840,7 +1844,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019bf5 with 0x00000120 Bytes
+	Serialized data: at 0x0000000000019c01 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 118]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_5
@@ -1848,7 +1852,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019d15 with 0x00000120 Bytes
+	Serialized data: at 0x0000000000019d21 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 119]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_6
@@ -1856,7 +1860,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019e35 with 0x00000120 Bytes
+	Serialized data: at 0x0000000000019e41 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 120]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_7
@@ -1864,7 +1868,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000019f55 with 0x00000120 Bytes
+	Serialized data: at 0x0000000000019f61 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 121]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_8
@@ -1872,7 +1876,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a075 with 0x000000b1 Bytes
+	Serialized data: at 0x000000000001a081 with 0x000000b1 Bytes
 	Export Flags: 0x00000001
 [Export 122]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.Lightning_Master_Mat.MaterialExpressionStaticSwitchParameter_9
@@ -1880,7 +1884,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a126 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001a132 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 123]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_0
@@ -1888,7 +1892,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a246 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001a252 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 124]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_1
@@ -1896,7 +1900,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a366 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001a372 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 125]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_10
@@ -1904,7 +1908,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a486 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001a492 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 126]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_12
@@ -1912,7 +1916,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a5a6 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001a5b2 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 127]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_2
@@ -1920,7 +1924,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a6c6 with 0x00000139 Bytes
+	Serialized data: at 0x000000000001a6d2 with 0x00000139 Bytes
 	Export Flags: 0x00000001
 [Export 128]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_3
@@ -1928,7 +1932,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a7ff with 0x00000139 Bytes
+	Serialized data: at 0x000000000001a80b with 0x00000139 Bytes
 	Export Flags: 0x00000001
 [Export 129]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_4
@@ -1936,7 +1940,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001a938 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001a944 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 130]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_5
@@ -1944,7 +1948,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001aa58 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001aa64 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 131]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_6
@@ -1952,7 +1956,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ab78 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001ab84 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 132]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_7
@@ -1960,7 +1964,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ac98 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001aca4 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 133]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_8
@@ -1968,7 +1972,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001adb8 with 0x000000b1 Bytes
+	Serialized data: at 0x000000000001adc4 with 0x000000b1 Bytes
 	Export Flags: 0x00000001
 [Export 134]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionStaticSwitchParameter_9
@@ -1976,7 +1980,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ae69 with 0x00000120 Bytes
+	Serialized data: at 0x000000000001ae75 with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 135]
 	Full Name: MaterialExpressionStaticSwitchParameter Materials.DustyFlare_Mat.MaterialExpressionStaticSwitchParameter_0
@@ -1984,7 +1988,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: DustyFlare_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001af89 with 0x00000100 Bytes
+	Serialized data: at 0x000000000001af95 with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 136]
 	Full Name: MaterialExpressionTextureSampleParameter2D Materials.Lightning_Master_Mat.MaterialExpressionTextureSampleParameter2D_0
@@ -1992,7 +1996,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: Lightning_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b089 with 0x000000f8 Bytes
+	Serialized data: at 0x000000000001b095 with 0x000000f8 Bytes
 	Export Flags: 0x00000001
 [Export 137]
 	Full Name: MaterialExpressionTextureSampleParameter2D Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionTextureSampleParameter2D_0
@@ -2000,7 +2004,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b181 with 0x000000f8 Bytes
+	Serialized data: at 0x000000000001b18d with 0x000000f8 Bytes
 	Export Flags: 0x00000001
 [Export 138]
 	Full Name: MaterialExpressionTextureSampleParameter2D Materials.DustyFlare_Mat.MaterialExpressionTextureSampleParameter2D_0
@@ -2008,7 +2012,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: DustyFlare_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b279 with 0x000000d8 Bytes
+	Serialized data: at 0x000000000001b285 with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 139]
 	Full Name: MaterialExpressionVectorParameter Materials.BoostCone_Add_Master_Mat.MaterialExpressionVectorParameter_0
@@ -2016,7 +2020,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: BoostCone_Add_Master_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b351 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b35d with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 140]
 	Full Name: MaterialExpressionVectorParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionVectorParameter_1
@@ -2024,7 +2028,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b3f9 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b405 with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 141]
 	Full Name: MaterialExpressionVectorParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionVectorParameter_2
@@ -2032,7 +2036,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b4a1 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b4ad with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 142]
 	Full Name: MaterialExpressionVectorParameter Materials.BaseRing_Mesh_02_MAT.MaterialExpressionVectorParameter_3
@@ -2040,7 +2044,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: BaseRing_Mesh_02_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b549 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b555 with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 143]
 	Full Name: MaterialExpressionVectorParameter Materials.LightningTrail_Bend_Master_V_Mat.MaterialExpressionVectorParameter_0
@@ -2048,7 +2052,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: LightningTrail_Bend_Master_V_Mat
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b5f1 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b5fd with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 144]
 	Full Name: MaterialExpressionVectorParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionVectorParameter_0
@@ -2056,7 +2060,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b699 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b6a5 with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 145]
 	Full Name: MaterialExpressionVectorParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionVectorParameter_2
@@ -2064,7 +2068,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b741 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b74d with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 146]
 	Full Name: MaterialExpressionVectorParameter Materials.VertexColorCone_Lightning_P_MAT.MaterialExpressionVectorParameter_3
@@ -2072,7 +2076,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: VertexColorCone_Lightning_P_MAT
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001b7e9 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000001b7f5 with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 149]
 	Full Name: MaterialFunction boost_zti.Psy_MaterialFunctions.VS_BoostStretch
@@ -2080,7 +2084,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialFunction
 	Outer: Psy_MaterialFunctions
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000001b891 with 0x00000090 Bytes
+	Serialized data: at 0x000000000001b89d with 0x00000090 Bytes
 	Export Flags: 0x00000001
 [Export 158]
 	Full Name: MaterialInstanceConstant Materials.BoostCone_Add_Master_MIC
@@ -2088,7 +2092,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001b921 with 0x00000274 Bytes
+	Serialized data: at 0x000000000001b92d with 0x00000274 Bytes
 	Export Flags: 0x00000001
 [Export 161]
 	Full Name: MaterialInstanceConstant Materials.LightningMesh_02_MIC
@@ -2096,7 +2100,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001bb95 with 0x000002fc Bytes
+	Serialized data: at 0x000000000001bba1 with 0x000002fc Bytes
 	Export Flags: 0x00000001
 [Export 162]
 	Full Name: MaterialInstanceConstant Materials.LightningMesh_Painted_MIC
@@ -2104,7 +2108,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001be91 with 0x000006fc Bytes
+	Serialized data: at 0x000000000001be9d with 0x000006fc Bytes
 	Export Flags: 0x00000001
 [Export 163]
 	Full Name: MaterialInstanceConstant Materials.LightningTrail_01_MIC
@@ -2112,7 +2116,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001c58d with 0x0000028d Bytes
+	Serialized data: at 0x000000000001c599 with 0x0000028d Bytes
 	Export Flags: 0x00000001
 [Export 164]
 	Full Name: MaterialInstanceConstant Materials.LightningTrail_02_MIC
@@ -2120,7 +2124,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001c81a with 0x00000391 Bytes
+	Serialized data: at 0x000000000001c826 with 0x00000391 Bytes
 	Export Flags: 0x00000001
 [Export 165]
 	Full Name: MaterialInstanceConstant Materials.LightningTrail_03_MIC
@@ -2128,7 +2132,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001cbab with 0x0000047d Bytes
+	Serialized data: at 0x000000000001cbb7 with 0x0000047d Bytes
 	Export Flags: 0x00000001
 [Export 166]
 	Full Name: MaterialInstanceConstant Materials.LightningTrail_04_MIC
@@ -2136,7 +2140,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001d028 with 0x00000291 Bytes
+	Serialized data: at 0x000000000001d034 with 0x00000291 Bytes
 	Export Flags: 0x00000001
 [Export 167]
 	Full Name: MaterialInstanceConstant Materials.LightningTrail_05_MIC
@@ -2144,7 +2148,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001d2b9 with 0x0000031d Bytes
+	Serialized data: at 0x000000000001d2c5 with 0x0000031d Bytes
 	Export Flags: 0x00000001
 [Export 168]
 	Full Name: MaterialInstanceConstant Materials.LightningTrail_06_A_MIC
@@ -2152,21 +2156,21 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: Materials
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000001d5d6 with 0x00000409 Bytes
+	Serialized data: at 0x000000000001d5e2 with 0x00000409 Bytes
 	Export Flags: 0x00000001
 [Export 171]
 	Full Name: ObjectReferencer boost_zti.StandaloneSeekFreeReferencer
 	Name: StandaloneSeekFreeReferencer
 	Class: ObjectReferencer
 	Object Flags: 0x0007000000000000
-	Serialized data: at 0x000000000001d9df with 0x0000002c Bytes
+	Serialized data: at 0x000000000001d9eb with 0x0000002c Bytes
 	Export Flags: 0x00000000
 [Export 198]
 	Full Name: Package boost_zti.boost_alienliquid
 	Name: boost_alienliquid
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da0b with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da17 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000105
@@ -2176,14 +2180,14 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: boost_alienliquid
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da17 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da23 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 206]
 	Full Name: Package boost_zti.Boost_Confetti
 	Name: Boost_Confetti
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da23 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da2f with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2193,14 +2197,14 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: Boost_Confetti
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da2f with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da3b with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 216]
 	Full Name: Package boost_zti.Boost_Sec
 	Name: Boost_Sec
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da3b with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da47 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000105
@@ -2210,7 +2214,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: Boost_Sec
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da47 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da53 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 218]
 	Full Name: Package Global.Materials
@@ -2218,14 +2222,14 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: Global
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da53 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da5f with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 225]
 	Full Name: Package boost_zti.boost_zti
 	Name: boost_zti
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da5f with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da6b with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2235,7 +2239,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: boost_zti
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da6b with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da77 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 227]
 	Full Name: Package boost_zti.boost_zti.Materials
@@ -2243,7 +2247,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: boost_zti
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da77 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da83 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 228]
 	Full Name: Package boost_zti.boost_zti.Textures
@@ -2251,14 +2255,14 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: boost_zti
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da83 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da8f with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 229]
 	Full Name: Package boost_zti.boost_zti_SF
 	Name: boost_zti_SF
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da8f with 0x0000000c Bytes
+	Serialized data: at 0x000000000001da9b with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x0288000d
@@ -2267,7 +2271,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: BoostBase
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001da9b with 0x0000000c Bytes
+	Serialized data: at 0x000000000001daa7 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2277,14 +2281,14 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: BoostBase
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001daa7 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001dab3 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 232]
 	Full Name: Package boost_zti.FX_Parents_Textures
 	Name: FX_Parents_Textures
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001dab3 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001dabf with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2293,7 +2297,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: LensFlares
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001dabf with 0x0000000c Bytes
+	Serialized data: at 0x000000000001dacb with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2303,14 +2307,14 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Package
 	Outer: LensFlares
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001dacb with 0x0000000c Bytes
+	Serialized data: at 0x000000000001dad7 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 [Export 240]
 	Full Name: Package boost_zti.LensFlares_Textures
 	Name: LensFlares_Textures
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001dad7 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001dae3 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2319,7 +2323,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: Psy_MaterialFunctions
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001dae3 with 0x0000000c Bytes
+	Serialized data: at 0x000000000001daef with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2328,7 +2332,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: SFX_Car_Boost
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001daef with 0x0000000c Bytes
+	Serialized data: at 0x000000000001dafb with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2337,7 +2341,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: SFX_UI_Boost
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000001dafb with 0x0000000c Bytes
+	Serialized data: at 0x000000000001db07 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -2347,7 +2351,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParameterDispenser_X
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000400
-	Serialized data: at 0x000000000001db07 with 0x00000010 Bytes
+	Serialized data: at 0x000000000001db13 with 0x00000010 Bytes
 	Export Flags: 0x00000001
 [Export 250]
 	Full Name: ParameterDispenser_X boost_zti.BoostBase.FXActor.ParameterDispenser_X_0
@@ -2355,7 +2359,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParameterDispenser_X
 	Outer: FXActor
 	Object Flags: 0x0007000402000400
-	Serialized data: at 0x000000000001db17 with 0x00000010 Bytes
+	Serialized data: at 0x000000000001db23 with 0x00000010 Bytes
 	Export Flags: 0x00000001
 [Export 251]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_0.ParticleLODLevel_0
@@ -2363,7 +2367,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_0
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001db27 with 0x000000bc Bytes
+	Serialized data: at 0x000000000001db33 with 0x000000bc Bytes
 	Export Flags: 0x00000001
 [Export 252]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_0.ParticleLODLevel_17
@@ -2371,7 +2375,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_0
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001dbe3 with 0x000000d8 Bytes
+	Serialized data: at 0x000000000001dbef with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 253]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_1.ParticleLODLevel_0
@@ -2379,7 +2383,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_1
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001dcbb with 0x000000b8 Bytes
+	Serialized data: at 0x000000000001dcc7 with 0x000000b8 Bytes
 	Export Flags: 0x00000001
 [Export 254]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_1.ParticleLODLevel_14
@@ -2387,7 +2391,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_1
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001dd73 with 0x000000d4 Bytes
+	Serialized data: at 0x000000000001dd7f with 0x000000d4 Bytes
 	Export Flags: 0x00000001
 [Export 255]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_10.ParticleLODLevel_22
@@ -2395,7 +2399,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_10
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001de47 with 0x000000c0 Bytes
+	Serialized data: at 0x000000000001de53 with 0x000000c0 Bytes
 	Export Flags: 0x00000001
 [Export 256]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_10.ParticleLODLevel_6
@@ -2403,7 +2407,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_10
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001df07 with 0x000000a4 Bytes
+	Serialized data: at 0x000000000001df13 with 0x000000a4 Bytes
 	Export Flags: 0x00000001
 [Export 257]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_11.ParticleLODLevel_23
@@ -2411,7 +2415,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_11
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001dfab with 0x000000c0 Bytes
+	Serialized data: at 0x000000000001dfb7 with 0x000000c0 Bytes
 	Export Flags: 0x00000001
 [Export 258]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_11.ParticleLODLevel_8
@@ -2419,7 +2423,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_11
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e06b with 0x000000a4 Bytes
+	Serialized data: at 0x000000000001e077 with 0x000000a4 Bytes
 	Export Flags: 0x00000001
 [Export 259]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_13.ParticleLODLevel_25
@@ -2427,7 +2431,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_13
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e10f with 0x000000c8 Bytes
+	Serialized data: at 0x000000000001e11b with 0x000000c8 Bytes
 	Export Flags: 0x00000001
 [Export 260]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_13.ParticleLODLevel_3
@@ -2435,7 +2439,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_13
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e1d7 with 0x000000ac Bytes
+	Serialized data: at 0x000000000001e1e3 with 0x000000ac Bytes
 	Export Flags: 0x00000001
 [Export 261]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_14.ParticleLODLevel_0
@@ -2443,7 +2447,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_14
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e283 with 0x000000a0 Bytes
+	Serialized data: at 0x000000000001e28f with 0x000000a0 Bytes
 	Export Flags: 0x00000001
 [Export 262]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_14.ParticleLODLevel_20
@@ -2451,7 +2455,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_14
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e323 with 0x000000bc Bytes
+	Serialized data: at 0x000000000001e32f with 0x000000bc Bytes
 	Export Flags: 0x00000001
 [Export 263]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_15.ParticleLODLevel_1
@@ -2459,7 +2463,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_15
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e3df with 0x000000a0 Bytes
+	Serialized data: at 0x000000000001e3eb with 0x000000a0 Bytes
 	Export Flags: 0x00000001
 [Export 264]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_15.ParticleLODLevel_21
@@ -2467,7 +2471,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_15
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e47f with 0x000000bc Bytes
+	Serialized data: at 0x000000000001e48b with 0x000000bc Bytes
 	Export Flags: 0x00000001
 [Export 265]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_4.ParticleLODLevel_0
@@ -2475,7 +2479,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_4
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e53b with 0x000000b4 Bytes
+	Serialized data: at 0x000000000001e547 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 266]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_4.ParticleLODLevel_15
@@ -2483,7 +2487,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_4
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e5ef with 0x000000d0 Bytes
+	Serialized data: at 0x000000000001e5fb with 0x000000d0 Bytes
 	Export Flags: 0x00000001
 [Export 267]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_5.ParticleLODLevel_2
@@ -2491,7 +2495,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_5
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e6bf with 0x000000ac Bytes
+	Serialized data: at 0x000000000001e6cb with 0x000000ac Bytes
 	Export Flags: 0x00000001
 [Export 268]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_5.ParticleLODLevel_24
@@ -2499,7 +2503,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_5
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e76b with 0x000000c8 Bytes
+	Serialized data: at 0x000000000001e777 with 0x000000c8 Bytes
 	Export Flags: 0x00000001
 [Export 269]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_6.ParticleLODLevel_0
@@ -2507,7 +2511,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_6
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e833 with 0x00000090 Bytes
+	Serialized data: at 0x000000000001e83f with 0x00000090 Bytes
 	Export Flags: 0x00000001
 [Export 270]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_6.ParticleLODLevel_13
@@ -2515,7 +2519,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_6
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e8c3 with 0x000000ac Bytes
+	Serialized data: at 0x000000000001e8cf with 0x000000ac Bytes
 	Export Flags: 0x00000001
 [Export 271]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_7.ParticleLODLevel_0
@@ -2523,7 +2527,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_7
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001e96f with 0x000000b4 Bytes
+	Serialized data: at 0x000000000001e97b with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 272]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_7.ParticleLODLevel_16
@@ -2531,7 +2535,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_7
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ea23 with 0x000000d0 Bytes
+	Serialized data: at 0x000000000001ea2f with 0x000000d0 Bytes
 	Export Flags: 0x00000001
 [Export 273]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_8.ParticleLODLevel_18
@@ -2539,7 +2543,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_8
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001eaf3 with 0x000000bc Bytes
+	Serialized data: at 0x000000000001eaff with 0x000000bc Bytes
 	Export Flags: 0x00000001
 [Export 274]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_8.ParticleLODLevel_2
@@ -2547,7 +2551,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_8
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ebaf with 0x000000a0 Bytes
+	Serialized data: at 0x000000000001ebbb with 0x000000a0 Bytes
 	Export Flags: 0x00000001
 [Export 275]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_9.ParticleLODLevel_19
@@ -2555,7 +2559,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_9
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ec4f with 0x000000bc Bytes
+	Serialized data: at 0x000000000001ec5b with 0x000000bc Bytes
 	Export Flags: 0x00000001
 [Export 276]
 	Full Name: ParticleLODLevel FX.Boost_Painted_PS.ParticleSpriteEmitter_9.ParticleLODLevel_4
@@ -2563,7 +2567,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_9
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ed0b with 0x000000a0 Bytes
+	Serialized data: at 0x000000000001ed17 with 0x000000a0 Bytes
 	Export Flags: 0x00000001
 [Export 277]
 	Full Name: ParticleLODLevel FX.Drive_PS.ParticleSpriteEmitter_0.ParticleLODLevel_1
@@ -2571,7 +2575,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_0
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001edab with 0x0000009c Bytes
+	Serialized data: at 0x000000000001edb7 with 0x0000009c Bytes
 	Export Flags: 0x00000001
 [Export 278]
 	Full Name: ParticleLODLevel FX.Drive_PS.ParticleSpriteEmitter_0.ParticleLODLevel_2
@@ -2579,7 +2583,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_0
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ee47 with 0x000000b8 Bytes
+	Serialized data: at 0x000000000001ee53 with 0x000000b8 Bytes
 	Export Flags: 0x00000001
 [Export 279]
 	Full Name: ParticleLODLevel FX.Drive_PS.ParticleSpriteEmitter_1.ParticleLODLevel_4
@@ -2587,7 +2591,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_1
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001eeff with 0x0000009c Bytes
+	Serialized data: at 0x000000000001ef0b with 0x0000009c Bytes
 	Export Flags: 0x00000001
 [Export 280]
 	Full Name: ParticleLODLevel FX.Drive_PS.ParticleSpriteEmitter_1.ParticleLODLevel_5
@@ -2595,7 +2599,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleLODLevel
 	Outer: ParticleSpriteEmitter_1
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ef9b with 0x000000b8 Bytes
+	Serialized data: at 0x000000000001efa7 with 0x000000b8 Bytes
 	Export Flags: 0x00000001
 [Export 281]
 	Full Name: ParticleModuleAcceleration FX.Boost_Painted_PS.ParticleModuleAcceleration_0
@@ -2603,7 +2607,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleAcceleration
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f053 with 0x00000141 Bytes
+	Serialized data: at 0x000000000001f05f with 0x00000141 Bytes
 	Export Flags: 0x00000001
 [Export 282]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_0
@@ -2611,7 +2615,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f194 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f1a0 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 283]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_1
@@ -2619,7 +2623,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f265 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f271 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 284]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_11
@@ -2627,7 +2631,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f336 with 0x000000f1 Bytes
+	Serialized data: at 0x000000000001f342 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 285]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_13
@@ -2635,7 +2639,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f427 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f433 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 286]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_14
@@ -2643,7 +2647,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f4f8 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f504 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 287]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_15
@@ -2651,7 +2655,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f5c9 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f5d5 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 288]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_16
@@ -2659,7 +2663,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f69a with 0x0000010a Bytes
+	Serialized data: at 0x000000000001f6a6 with 0x0000010a Bytes
 	Export Flags: 0x00000001
 [Export 289]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_17
@@ -2667,7 +2671,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f7a4 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f7b0 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 290]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_5
@@ -2675,7 +2679,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f875 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f881 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 291]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_6
@@ -2683,7 +2687,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001f946 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001f952 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 292]
 	Full Name: ParticleModuleColor FX.Boost_Painted_PS.ParticleModuleColor_9
@@ -2691,7 +2695,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001fa17 with 0x000000d1 Bytes
+	Serialized data: at 0x000000000001fa23 with 0x000000d1 Bytes
 	Export Flags: 0x00000001
 [Export 293]
 	Full Name: ParticleModuleColor FX.Drive_PS.ParticleModuleColor_0
@@ -2699,7 +2703,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001fae8 with 0x000000f1 Bytes
+	Serialized data: at 0x000000000001faf4 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 294]
 	Full Name: ParticleModuleColor FX.Drive_PS.ParticleModuleColor_1
@@ -2707,7 +2711,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColor
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001fbd9 with 0x000000f1 Bytes
+	Serialized data: at 0x000000000001fbe5 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 295]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_0
@@ -2715,7 +2719,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001fcca with 0x00000181 Bytes
+	Serialized data: at 0x000000000001fcd6 with 0x00000181 Bytes
 	Export Flags: 0x00000001
 [Export 296]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_1
@@ -2723,7 +2727,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001fe4b with 0x000000f1 Bytes
+	Serialized data: at 0x000000000001fe57 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 297]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_12
@@ -2731,7 +2735,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000001ff3c with 0x00000181 Bytes
+	Serialized data: at 0x000000000001ff48 with 0x00000181 Bytes
 	Export Flags: 0x00000001
 [Export 298]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_15
@@ -2739,7 +2743,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000200bd with 0x000000f1 Bytes
+	Serialized data: at 0x00000000000200c9 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 299]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_16
@@ -2747,7 +2751,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000201ae with 0x000000f1 Bytes
+	Serialized data: at 0x00000000000201ba with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 300]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_4
@@ -2755,7 +2759,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002029f with 0x00000181 Bytes
+	Serialized data: at 0x00000000000202ab with 0x00000181 Bytes
 	Export Flags: 0x00000001
 [Export 301]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_7
@@ -2763,7 +2767,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020420 with 0x00000179 Bytes
+	Serialized data: at 0x000000000002042c with 0x00000179 Bytes
 	Export Flags: 0x00000001
 [Export 302]
 	Full Name: ParticleModuleColorScaleOverLife FX.Boost_Painted_PS.ParticleModuleColorScaleOverLife_8
@@ -2771,7 +2775,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020599 with 0x00000181 Bytes
+	Serialized data: at 0x00000000000205a5 with 0x00000181 Bytes
 	Export Flags: 0x00000001
 [Export 303]
 	Full Name: ParticleModuleColorScaleOverLife FX.Drive_PS.ParticleModuleColorScaleOverLife_0
@@ -2779,7 +2783,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002071a with 0x000000f1 Bytes
+	Serialized data: at 0x0000000000020726 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 304]
 	Full Name: ParticleModuleColorScaleOverLife FX.Drive_PS.ParticleModuleColorScaleOverLife_1
@@ -2787,7 +2791,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleColorScaleOverLife
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002080b with 0x000000f1 Bytes
+	Serialized data: at 0x0000000000020817 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 305]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_0
@@ -2795,7 +2799,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000208fc with 0x0000009d Bytes
+	Serialized data: at 0x0000000000020908 with 0x0000009d Bytes
 	Export Flags: 0x00000001
 [Export 306]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_1
@@ -2803,7 +2807,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020999 with 0x0000009d Bytes
+	Serialized data: at 0x00000000000209a5 with 0x0000009d Bytes
 	Export Flags: 0x00000001
 [Export 307]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_10
@@ -2811,7 +2815,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020a36 with 0x00000108 Bytes
+	Serialized data: at 0x0000000000020a42 with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 308]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_11
@@ -2819,7 +2823,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020b3e with 0x00000108 Bytes
+	Serialized data: at 0x0000000000020b4a with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 309]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_14
@@ -2827,7 +2831,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020c46 with 0x00000108 Bytes
+	Serialized data: at 0x0000000000020c52 with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 310]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_15
@@ -2835,7 +2839,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020d4e with 0x00000108 Bytes
+	Serialized data: at 0x0000000000020d5a with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 311]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_2
@@ -2843,7 +2847,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020e56 with 0x00000108 Bytes
+	Serialized data: at 0x0000000000020e62 with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 312]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_4
@@ -2851,7 +2855,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020f5e with 0x0000009d Bytes
+	Serialized data: at 0x0000000000020f6a with 0x0000009d Bytes
 	Export Flags: 0x00000001
 [Export 313]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_6
@@ -2859,7 +2863,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000020ffb with 0x0000009d Bytes
+	Serialized data: at 0x0000000000021007 with 0x0000009d Bytes
 	Export Flags: 0x00000001
 [Export 314]
 	Full Name: ParticleModuleLifetime FX.Boost_Painted_PS.ParticleModuleLifetime_9
@@ -2867,7 +2871,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000021098 with 0x00000108 Bytes
+	Serialized data: at 0x00000000000210a4 with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 315]
 	Full Name: ParticleModuleLifetime FX.Drive_PS.ParticleModuleLifetime_0
@@ -2875,7 +2879,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000211a0 with 0x00000108 Bytes
+	Serialized data: at 0x00000000000211ac with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 316]
 	Full Name: ParticleModuleLifetime FX.Drive_PS.ParticleModuleLifetime_1
@@ -2883,7 +2887,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLifetime
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000212a8 with 0x00000108 Bytes
+	Serialized data: at 0x00000000000212b4 with 0x00000108 Bytes
 	Export Flags: 0x00000001
 [Export 317]
 	Full Name: ParticleModuleLocationEmitter FX.Boost_Painted_PS.ParticleModuleLocationEmitter_0
@@ -2891,7 +2895,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000213b0 with 0x0000008e Bytes
+	Serialized data: at 0x00000000000213bc with 0x0000008e Bytes
 	Export Flags: 0x00000001
 [Export 318]
 	Full Name: ParticleModuleLocationEmitter FX.Boost_Painted_PS.ParticleModuleLocationEmitter_1
@@ -2899,7 +2903,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002143e with 0x0000008e Bytes
+	Serialized data: at 0x000000000002144a with 0x0000008e Bytes
 	Export Flags: 0x00000001
 [Export 319]
 	Full Name: ParticleModuleLocationEmitter FX.Boost_Painted_PS.ParticleModuleLocationEmitter_2
@@ -2907,7 +2911,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000214cc with 0x0000008e Bytes
+	Serialized data: at 0x00000000000214d8 with 0x0000008e Bytes
 	Export Flags: 0x00000001
 [Export 320]
 	Full Name: ParticleModuleLocationEmitter FX.Boost_Painted_PS.ParticleModuleLocationEmitter_3
@@ -2915,7 +2919,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002155a with 0x0000008e Bytes
+	Serialized data: at 0x0000000000021566 with 0x0000008e Bytes
 	Export Flags: 0x00000001
 [Export 321]
 	Full Name: ParticleModuleLocationPrimitiveCylinder FX.Boost_Painted_PS.ParticleModuleLocationPrimitiveCylinder_0
@@ -2923,7 +2927,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveCylinder
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000215e8 with 0x0000022b Bytes
+	Serialized data: at 0x00000000000215f4 with 0x0000022b Bytes
 	Export Flags: 0x00000001
 [Export 322]
 	Full Name: ParticleModuleLocationPrimitiveSphere FX.Boost_Painted_PS.ParticleModuleLocationPrimitiveSphere_0
@@ -2931,7 +2935,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveSphere
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000021813 with 0x000001a6 Bytes
+	Serialized data: at 0x000000000002181f with 0x000001a6 Bytes
 	Export Flags: 0x00000001
 [Export 323]
 	Full Name: ParticleModuleLocationPrimitiveSphere FX.Boost_Painted_PS.ParticleModuleLocationPrimitiveSphere_1
@@ -2939,7 +2943,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveSphere
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000219b9 with 0x000001a6 Bytes
+	Serialized data: at 0x00000000000219c5 with 0x000001a6 Bytes
 	Export Flags: 0x00000001
 [Export 324]
 	Full Name: ParticleModuleLocationPrimitiveSphere FX.Boost_Painted_PS.ParticleModuleLocationPrimitiveSphere_2
@@ -2947,7 +2951,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveSphere
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000021b5f with 0x0000016a Bytes
+	Serialized data: at 0x0000000000021b6b with 0x0000016a Bytes
 	Export Flags: 0x00000001
 [Export 325]
 	Full Name: ParticleModuleLocationPrimitiveSphere FX.Boost_Painted_PS.ParticleModuleLocationPrimitiveSphere_3
@@ -2955,7 +2959,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveSphere
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000021cc9 with 0x0000016a Bytes
+	Serialized data: at 0x0000000000021cd5 with 0x0000016a Bytes
 	Export Flags: 0x00000001
 [Export 326]
 	Full Name: ParticleModuleLocationPrimitiveSphere FX.Boost_Painted_PS.ParticleModuleLocationPrimitiveSphere_4
@@ -2963,7 +2967,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveSphere
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000021e33 with 0x0000016a Bytes
+	Serialized data: at 0x0000000000021e3f with 0x0000016a Bytes
 	Export Flags: 0x00000001
 [Export 327]
 	Full Name: ParticleModuleLocationPrimitiveSphere FX.Drive_PS.ParticleModuleLocationPrimitiveSphere_0
@@ -2971,7 +2975,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveSphere
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000021f9d with 0x0000016a Bytes
+	Serialized data: at 0x0000000000021fa9 with 0x0000016a Bytes
 	Export Flags: 0x00000001
 [Export 328]
 	Full Name: ParticleModuleLocationPrimitiveSphere FX.Drive_PS.ParticleModuleLocationPrimitiveSphere_1
@@ -2979,7 +2983,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleLocationPrimitiveSphere
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000022107 with 0x0000016a Bytes
+	Serialized data: at 0x0000000000022113 with 0x0000016a Bytes
 	Export Flags: 0x00000001
 [Export 329]
 	Full Name: ParticleModuleOrientationAxisLock FX.Boost_Painted_PS.ParticleModuleOrientationAxisLock_0
@@ -2987,7 +2991,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleOrientationAxisLock
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000022271 with 0x0000006e Bytes
+	Serialized data: at 0x000000000002227d with 0x0000006e Bytes
 	Export Flags: 0x00000001
 [Export 330]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_0
@@ -2995,7 +2999,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000222df with 0x00000791 Bytes
+	Serialized data: at 0x00000000000222eb with 0x00000791 Bytes
 	Export Flags: 0x00000001
 [Export 331]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_1
@@ -3003,7 +3007,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000022a70 with 0x00000789 Bytes
+	Serialized data: at 0x0000000000022a7c with 0x00000789 Bytes
 	Export Flags: 0x00000001
 [Export 332]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_10
@@ -3011,7 +3015,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000231f9 with 0x00000781 Bytes
+	Serialized data: at 0x0000000000023205 with 0x00000781 Bytes
 	Export Flags: 0x00000001
 [Export 333]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_11
@@ -3019,7 +3023,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002397a with 0x00000781 Bytes
+	Serialized data: at 0x0000000000023986 with 0x00000781 Bytes
 	Export Flags: 0x00000001
 [Export 334]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_2
@@ -3027,7 +3031,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000240fb with 0x00000791 Bytes
+	Serialized data: at 0x0000000000024107 with 0x00000791 Bytes
 	Export Flags: 0x00000001
 [Export 335]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_4
@@ -3035,7 +3039,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002488c with 0x00000781 Bytes
+	Serialized data: at 0x0000000000024898 with 0x00000781 Bytes
 	Export Flags: 0x00000001
 [Export 336]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_5
@@ -3043,7 +3047,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002500d with 0x00000791 Bytes
+	Serialized data: at 0x0000000000025019 with 0x00000791 Bytes
 	Export Flags: 0x00000001
 [Export 337]
 	Full Name: ParticleModuleParameterDynamic FX.Boost_Painted_PS.ParticleModuleParameterDynamic_8
@@ -3051,7 +3055,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002579e with 0x00000781 Bytes
+	Serialized data: at 0x00000000000257aa with 0x00000781 Bytes
 	Export Flags: 0x00000001
 [Export 338]
 	Full Name: ParticleModuleParameterDynamic FX.Drive_PS.ParticleModuleParameterDynamic_0
@@ -3059,7 +3063,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000025f1f with 0x00000781 Bytes
+	Serialized data: at 0x0000000000025f2b with 0x00000781 Bytes
 	Export Flags: 0x00000001
 [Export 339]
 	Full Name: ParticleModuleParameterDynamic FX.Drive_PS.ParticleModuleParameterDynamic_1
@@ -3067,7 +3071,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleParameterDynamic
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000266a0 with 0x00000781 Bytes
+	Serialized data: at 0x00000000000266ac with 0x00000781 Bytes
 	Export Flags: 0x00000001
 [Export 340]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_0
@@ -3075,7 +3079,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000026e21 with 0x000000f7 Bytes
+	Serialized data: at 0x0000000000026e2d with 0x000000f7 Bytes
 	Export Flags: 0x00000001
 [Export 341]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_1
@@ -3083,7 +3087,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000026f18 with 0x000000f7 Bytes
+	Serialized data: at 0x0000000000026f24 with 0x000000f7 Bytes
 	Export Flags: 0x00000001
 [Export 342]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_12
@@ -3091,7 +3095,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002700f with 0x0000011c Bytes
+	Serialized data: at 0x000000000002701b with 0x0000011c Bytes
 	Export Flags: 0x00000001
 [Export 343]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_13
@@ -3099,7 +3103,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002712b with 0x000000f4 Bytes
+	Serialized data: at 0x0000000000027137 with 0x000000f4 Bytes
 	Export Flags: 0x00000001
 [Export 344]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_3
@@ -3107,7 +3111,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002721f with 0x00000163 Bytes
+	Serialized data: at 0x000000000002722b with 0x00000163 Bytes
 	Export Flags: 0x00000001
 [Export 345]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_4
@@ -3115,7 +3119,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027382 with 0x000000f7 Bytes
+	Serialized data: at 0x000000000002738e with 0x000000f7 Bytes
 	Export Flags: 0x00000001
 [Export 346]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_6
@@ -3123,7 +3127,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027479 with 0x000000f7 Bytes
+	Serialized data: at 0x0000000000027485 with 0x000000f7 Bytes
 	Export Flags: 0x00000001
 [Export 347]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_7
@@ -3131,7 +3135,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027570 with 0x0000017c Bytes
+	Serialized data: at 0x000000000002757c with 0x0000017c Bytes
 	Export Flags: 0x00000001
 [Export 348]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_8
@@ -3139,7 +3143,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000276ec with 0x0000017c Bytes
+	Serialized data: at 0x00000000000276f8 with 0x0000017c Bytes
 	Export Flags: 0x00000001
 [Export 349]
 	Full Name: ParticleModuleRequired FX.Boost_Painted_PS.ParticleModuleRequired_9
@@ -3147,7 +3151,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027868 with 0x00000138 Bytes
+	Serialized data: at 0x0000000000027874 with 0x00000138 Bytes
 	Export Flags: 0x00000001
 [Export 350]
 	Full Name: ParticleModuleRequired FX.Drive_PS.ParticleModuleRequired_0
@@ -3155,7 +3159,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000279a0 with 0x0000017c Bytes
+	Serialized data: at 0x00000000000279ac with 0x0000017c Bytes
 	Export Flags: 0x00000001
 [Export 351]
 	Full Name: ParticleModuleRequired FX.Drive_PS.ParticleModuleRequired_1
@@ -3163,7 +3167,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleRequired
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027b1c with 0x0000017c Bytes
+	Serialized data: at 0x0000000000027b28 with 0x0000017c Bytes
 	Export Flags: 0x00000001
 [Export 352]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_0
@@ -3171,7 +3175,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027c98 with 0x000000ad Bytes
+	Serialized data: at 0x0000000000027ca4 with 0x000000ad Bytes
 	Export Flags: 0x00000001
 [Export 353]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_1
@@ -3179,7 +3183,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027d45 with 0x000000ad Bytes
+	Serialized data: at 0x0000000000027d51 with 0x000000ad Bytes
 	Export Flags: 0x00000001
 [Export 354]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_10
@@ -3187,7 +3191,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027df2 with 0x00000128 Bytes
+	Serialized data: at 0x0000000000027dfe with 0x00000128 Bytes
 	Export Flags: 0x00000001
 [Export 355]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_11
@@ -3195,7 +3199,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000027f1a with 0x00000128 Bytes
+	Serialized data: at 0x0000000000027f26 with 0x00000128 Bytes
 	Export Flags: 0x00000001
 [Export 356]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_12
@@ -3203,7 +3207,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028042 with 0x00000128 Bytes
+	Serialized data: at 0x000000000002804e with 0x00000128 Bytes
 	Export Flags: 0x00000001
 [Export 357]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_13
@@ -3211,7 +3215,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002816a with 0x00000128 Bytes
+	Serialized data: at 0x0000000000028176 with 0x00000128 Bytes
 	Export Flags: 0x00000001
 [Export 358]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_15
@@ -3219,7 +3223,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028292 with 0x00000141 Bytes
+	Serialized data: at 0x000000000002829e with 0x00000141 Bytes
 	Export Flags: 0x00000001
 [Export 359]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_2
@@ -3227,7 +3231,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000283d3 with 0x000000ad Bytes
+	Serialized data: at 0x00000000000283df with 0x000000ad Bytes
 	Export Flags: 0x00000001
 [Export 360]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_5
@@ -3235,7 +3239,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028480 with 0x00000141 Bytes
+	Serialized data: at 0x000000000002848c with 0x00000141 Bytes
 	Export Flags: 0x00000001
 [Export 361]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_6
@@ -3243,7 +3247,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000285c1 with 0x000000ad Bytes
+	Serialized data: at 0x00000000000285cd with 0x000000ad Bytes
 	Export Flags: 0x00000001
 [Export 362]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_7
@@ -3251,7 +3255,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002866e with 0x000000ad Bytes
+	Serialized data: at 0x000000000002867a with 0x000000ad Bytes
 	Export Flags: 0x00000001
 [Export 363]
 	Full Name: ParticleModuleSize FX.Boost_Painted_PS.ParticleModuleSize_9
@@ -3259,7 +3263,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002871b with 0x000000f0 Bytes
+	Serialized data: at 0x0000000000028727 with 0x000000f0 Bytes
 	Export Flags: 0x00000001
 [Export 364]
 	Full Name: ParticleModuleSize FX.Drive_PS.ParticleModuleSize_0
@@ -3267,7 +3271,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002880b with 0x00000128 Bytes
+	Serialized data: at 0x0000000000028817 with 0x00000128 Bytes
 	Export Flags: 0x00000001
 [Export 365]
 	Full Name: ParticleModuleSize FX.Drive_PS.ParticleModuleSize_1
@@ -3275,7 +3279,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSize
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028933 with 0x00000128 Bytes
+	Serialized data: at 0x000000000002893f with 0x00000128 Bytes
 	Export Flags: 0x00000001
 [Export 366]
 	Full Name: ParticleModuleSizeMultiplyLife FX.Boost_Painted_PS.ParticleModuleSizeMultiplyLife_1
@@ -3283,7 +3287,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSizeMultiplyLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028a5b with 0x000001ad Bytes
+	Serialized data: at 0x0000000000028a67 with 0x000001ad Bytes
 	Export Flags: 0x00000001
 [Export 367]
 	Full Name: ParticleModuleSizeMultiplyLife FX.Boost_Painted_PS.ParticleModuleSizeMultiplyLife_2
@@ -3291,7 +3295,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSizeMultiplyLife
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028c08 with 0x00000225 Bytes
+	Serialized data: at 0x0000000000028c14 with 0x00000225 Bytes
 	Export Flags: 0x00000001
 [Export 368]
 	Full Name: ParticleModuleSizeScaleByTime FX.Boost_Painted_PS.ParticleModuleSizeScaleByTime_0
@@ -3299,7 +3303,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSizeScaleByTime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028e2d with 0x0000014d Bytes
+	Serialized data: at 0x0000000000028e39 with 0x0000014d Bytes
 	Export Flags: 0x00000001
 [Export 369]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_0
@@ -3307,7 +3311,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000028f7a with 0x000000e1 Bytes
+	Serialized data: at 0x0000000000028f86 with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 370]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_1
@@ -3315,7 +3319,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002905b with 0x000000e1 Bytes
+	Serialized data: at 0x0000000000029067 with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 371]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_10
@@ -3323,7 +3327,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002913c with 0x000000e1 Bytes
+	Serialized data: at 0x0000000000029148 with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 372]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_11
@@ -3331,7 +3335,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002921d with 0x000000e1 Bytes
+	Serialized data: at 0x0000000000029229 with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 373]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_4
@@ -3339,7 +3343,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000292fe with 0x000000e1 Bytes
+	Serialized data: at 0x000000000002930a with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 374]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_5
@@ -3347,7 +3351,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000293df with 0x000000e1 Bytes
+	Serialized data: at 0x00000000000293eb with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 375]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_6
@@ -3355,7 +3359,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000294c0 with 0x0000012d Bytes
+	Serialized data: at 0x00000000000294cc with 0x0000012d Bytes
 	Export Flags: 0x00000001
 [Export 376]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_7
@@ -3363,7 +3367,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000295ed with 0x000000e1 Bytes
+	Serialized data: at 0x00000000000295f9 with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 377]
 	Full Name: ParticleModuleSpawn FX.Boost_Painted_PS.ParticleModuleSpawn_8
@@ -3371,7 +3375,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000296ce with 0x000000e1 Bytes
+	Serialized data: at 0x00000000000296da with 0x000000e1 Bytes
 	Export Flags: 0x00000001
 [Export 378]
 	Full Name: ParticleModuleSpawn FX.Drive_PS.ParticleModuleSpawn_0
@@ -3379,7 +3383,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000297af with 0x000000b5 Bytes
+	Serialized data: at 0x00000000000297bb with 0x000000b5 Bytes
 	Export Flags: 0x00000001
 [Export 379]
 	Full Name: ParticleModuleSpawn FX.Drive_PS.ParticleModuleSpawn_1
@@ -3387,7 +3391,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawn
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029864 with 0x000000b5 Bytes
+	Serialized data: at 0x0000000000029870 with 0x000000b5 Bytes
 	Export Flags: 0x00000001
 [Export 380]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_1
@@ -3395,7 +3399,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029919 with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029925 with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 381]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_10
@@ -3403,7 +3407,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000299c2 with 0x000000a9 Bytes
+	Serialized data: at 0x00000000000299ce with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 382]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_11
@@ -3411,7 +3415,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029a6b with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029a77 with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 383]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_3
@@ -3419,7 +3423,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029b14 with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029b20 with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 384]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_4
@@ -3427,7 +3431,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029bbd with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029bc9 with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 385]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_5
@@ -3435,7 +3439,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029c66 with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029c72 with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 386]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_6
@@ -3443,7 +3447,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029d0f with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029d1b with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 387]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_7
@@ -3451,7 +3455,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029db8 with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029dc4 with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 388]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_8
@@ -3459,7 +3463,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029e61 with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029e6d with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 389]
 	Full Name: ParticleModuleSpawnPerUnit FX.Boost_Painted_PS.ParticleModuleSpawnPerUnit_9
@@ -3467,7 +3471,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSpawnPerUnit
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029f0a with 0x000000a9 Bytes
+	Serialized data: at 0x0000000000029f16 with 0x000000a9 Bytes
 	Export Flags: 0x00000001
 [Export 390]
 	Full Name: ParticleModuleSubUV FX.Boost_Painted_PS.ParticleModuleSubUV_0
@@ -3475,7 +3479,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSubUV
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000029fb3 with 0x00000105 Bytes
+	Serialized data: at 0x0000000000029fbf with 0x00000105 Bytes
 	Export Flags: 0x00000001
 [Export 391]
 	Full Name: ParticleModuleSubUV FX.Boost_Painted_PS.ParticleModuleSubUV_1
@@ -3483,7 +3487,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSubUV
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a0b8 with 0x00000105 Bytes
+	Serialized data: at 0x000000000002a0c4 with 0x00000105 Bytes
 	Export Flags: 0x00000001
 [Export 392]
 	Full Name: ParticleModuleSubUV FX.Boost_Painted_PS.ParticleModuleSubUV_2
@@ -3491,7 +3495,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSubUV
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a1bd with 0x00000105 Bytes
+	Serialized data: at 0x000000000002a1c9 with 0x00000105 Bytes
 	Export Flags: 0x00000001
 [Export 393]
 	Full Name: ParticleModuleSubUV FX.Boost_Painted_PS.ParticleModuleSubUV_4
@@ -3499,7 +3503,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSubUV
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a2c2 with 0x00000105 Bytes
+	Serialized data: at 0x000000000002a2ce with 0x00000105 Bytes
 	Export Flags: 0x00000001
 [Export 394]
 	Full Name: ParticleModuleSubUV FX.Drive_PS.ParticleModuleSubUV_0
@@ -3507,7 +3511,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSubUV
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a3c7 with 0x00000105 Bytes
+	Serialized data: at 0x000000000002a3d3 with 0x00000105 Bytes
 	Export Flags: 0x00000001
 [Export 395]
 	Full Name: ParticleModuleSubUV FX.Drive_PS.ParticleModuleSubUV_1
@@ -3515,7 +3519,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleSubUV
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a4cc with 0x00000105 Bytes
+	Serialized data: at 0x000000000002a4d8 with 0x00000105 Bytes
 	Export Flags: 0x00000001
 [Export 396]
 	Full Name: ParticleModuleTypeDataRibbon FX.Boost_Painted_PS.ParticleModuleTypeDataRibbon_0
@@ -3523,7 +3527,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleTypeDataRibbon
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a5d1 with 0x000000b3 Bytes
+	Serialized data: at 0x000000000002a5dd with 0x000000b3 Bytes
 	Export Flags: 0x00000001
 [Export 397]
 	Full Name: ParticleModuleTypeDataRibbon FX.Boost_Painted_PS.ParticleModuleTypeDataRibbon_1
@@ -3531,7 +3535,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleTypeDataRibbon
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a684 with 0x000000b3 Bytes
+	Serialized data: at 0x000000000002a690 with 0x000000b3 Bytes
 	Export Flags: 0x00000001
 [Export 398]
 	Full Name: ParticleModuleTypeDataRibbon FX.Boost_Painted_PS.ParticleModuleTypeDataRibbon_2
@@ -3539,7 +3543,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleTypeDataRibbon
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a737 with 0x000000b3 Bytes
+	Serialized data: at 0x000000000002a743 with 0x000000b3 Bytes
 	Export Flags: 0x00000001
 [Export 399]
 	Full Name: ParticleModuleTypeDataRibbon FX.Boost_Painted_PS.ParticleModuleTypeDataRibbon_3
@@ -3547,7 +3551,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleTypeDataRibbon
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a7ea with 0x000000b3 Bytes
+	Serialized data: at 0x000000000002a7f6 with 0x000000b3 Bytes
 	Export Flags: 0x00000001
 [Export 400]
 	Full Name: ParticleModuleVelocity FX.Boost_Painted_PS.ParticleModuleVelocity_0
@@ -3555,7 +3559,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002a89d with 0x0000016c Bytes
+	Serialized data: at 0x000000000002a8a9 with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 401]
 	Full Name: ParticleModuleVelocity FX.Boost_Painted_PS.ParticleModuleVelocity_1
@@ -3563,7 +3567,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002aa09 with 0x0000016c Bytes
+	Serialized data: at 0x000000000002aa15 with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 402]
 	Full Name: ParticleModuleVelocity FX.Boost_Painted_PS.ParticleModuleVelocity_10
@@ -3571,7 +3575,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002ab75 with 0x0000016c Bytes
+	Serialized data: at 0x000000000002ab81 with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 403]
 	Full Name: ParticleModuleVelocity FX.Boost_Painted_PS.ParticleModuleVelocity_2
@@ -3579,7 +3583,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002ace1 with 0x0000016c Bytes
+	Serialized data: at 0x000000000002aced with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 404]
 	Full Name: ParticleModuleVelocity FX.Boost_Painted_PS.ParticleModuleVelocity_3
@@ -3587,7 +3591,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002ae4d with 0x0000016c Bytes
+	Serialized data: at 0x000000000002ae59 with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 405]
 	Full Name: ParticleModuleVelocity FX.Boost_Painted_PS.ParticleModuleVelocity_4
@@ -3595,7 +3599,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002afb9 with 0x00000185 Bytes
+	Serialized data: at 0x000000000002afc5 with 0x00000185 Bytes
 	Export Flags: 0x00000001
 [Export 406]
 	Full Name: ParticleModuleVelocity FX.Boost_Painted_PS.ParticleModuleVelocity_9
@@ -3603,7 +3607,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b13e with 0x0000016c Bytes
+	Serialized data: at 0x000000000002b14a with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 407]
 	Full Name: ParticleModuleVelocity FX.Drive_PS.ParticleModuleVelocity_0
@@ -3611,7 +3615,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b2aa with 0x0000016c Bytes
+	Serialized data: at 0x000000000002b2b6 with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 408]
 	Full Name: ParticleModuleVelocity FX.Drive_PS.ParticleModuleVelocity_1
@@ -3619,7 +3623,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocity
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b416 with 0x0000016c Bytes
+	Serialized data: at 0x000000000002b422 with 0x0000016c Bytes
 	Export Flags: 0x00000001
 [Export 409]
 	Full Name: ParticleModuleVelocityOverLifetime FX.Boost_Painted_PS.ParticleModuleVelocityOverLifetime_0
@@ -3627,7 +3631,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocityOverLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b582 with 0x000000e2 Bytes
+	Serialized data: at 0x000000000002b58e with 0x000000e2 Bytes
 	Export Flags: 0x00000001
 [Export 410]
 	Full Name: ParticleModuleVelocityOverLifetime FX.Boost_Painted_PS.ParticleModuleVelocityOverLifetime_1
@@ -3635,7 +3639,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocityOverLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b664 with 0x000001c6 Bytes
+	Serialized data: at 0x000000000002b670 with 0x000001c6 Bytes
 	Export Flags: 0x00000001
 [Export 411]
 	Full Name: ParticleModuleVelocityOverLifetime FX.Boost_Painted_PS.ParticleModuleVelocityOverLifetime_4
@@ -3643,7 +3647,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocityOverLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b82a with 0x0000008a Bytes
+	Serialized data: at 0x000000000002b836 with 0x0000008a Bytes
 	Export Flags: 0x00000001
 [Export 412]
 	Full Name: ParticleModuleVelocityOverLifetime FX.Boost_Painted_PS.ParticleModuleVelocityOverLifetime_9
@@ -3651,7 +3655,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleModuleVelocityOverLifetime
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b8b4 with 0x0000008a Bytes
+	Serialized data: at 0x000000000002b8c0 with 0x0000008a Bytes
 	Export Flags: 0x00000001
 [Export 413]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_0
@@ -3659,7 +3663,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b93e with 0x00000050 Bytes
+	Serialized data: at 0x000000000002b94a with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 414]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_1
@@ -3667,7 +3671,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b98e with 0x00000050 Bytes
+	Serialized data: at 0x000000000002b99a with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 415]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_10
@@ -3675,7 +3679,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002b9de with 0x00000050 Bytes
+	Serialized data: at 0x000000000002b9ea with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 416]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_11
@@ -3683,7 +3687,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002ba2e with 0x00000050 Bytes
+	Serialized data: at 0x000000000002ba3a with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 417]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_12
@@ -3691,7 +3695,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002ba7e with 0x00000045 Bytes
+	Serialized data: at 0x000000000002ba8a with 0x00000045 Bytes
 	Export Flags: 0x00000001
 [Export 418]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_13
@@ -3699,7 +3703,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bac3 with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bacf with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 419]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_14
@@ -3707,7 +3711,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bb13 with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bb1f with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 420]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_15
@@ -3715,7 +3719,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bb63 with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bb6f with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 421]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_2
@@ -3723,7 +3727,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bbb3 with 0x00000045 Bytes
+	Serialized data: at 0x000000000002bbbf with 0x00000045 Bytes
 	Export Flags: 0x00000001
 [Export 422]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_3
@@ -3731,7 +3735,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bbf8 with 0x00000025 Bytes
+	Serialized data: at 0x000000000002bc04 with 0x00000025 Bytes
 	Export Flags: 0x00000001
 [Export 423]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_4
@@ -3739,7 +3743,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bc1d with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bc29 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 424]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_5
@@ -3747,7 +3751,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bc6d with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bc79 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 425]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_6
@@ -3755,7 +3759,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bcbd with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bcc9 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 426]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_7
@@ -3763,7 +3767,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bd0d with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bd19 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 427]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_8
@@ -3771,7 +3775,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bd5d with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bd69 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 428]
 	Full Name: ParticleSpriteEmitter FX.Boost_Painted_PS.ParticleSpriteEmitter_9
@@ -3779,7 +3783,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Boost_Painted_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bdad with 0x00000050 Bytes
+	Serialized data: at 0x000000000002bdb9 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 429]
 	Full Name: ParticleSpriteEmitter FX.Drive_PS.ParticleSpriteEmitter_0
@@ -3787,7 +3791,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002bdfd with 0x00000050 Bytes
+	Serialized data: at 0x000000000002be09 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 430]
 	Full Name: ParticleSpriteEmitter FX.Drive_PS.ParticleSpriteEmitter_1
@@ -3795,7 +3799,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSpriteEmitter
 	Outer: Drive_PS
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000002be4d with 0x00000050 Bytes
+	Serialized data: at 0x000000000002be59 with 0x00000050 Bytes
 	Export Flags: 0x00000001
 [Export 431]
 	Full Name: ParticleSystem FX.Boost_Painted_PS
@@ -3803,7 +3807,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSystem
 	Outer: FX
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000002be9d with 0x000001ee Bytes
+	Serialized data: at 0x000000000002bea9 with 0x000001ee Bytes
 	Export Flags: 0x00000001
 [Export 432]
 	Full Name: ParticleSystem FX.Drive_PS
@@ -3811,7 +3815,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSystem
 	Outer: FX
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000002c08b with 0x000001b6 Bytes
+	Serialized data: at 0x000000000002c097 with 0x000001b6 Bytes
 	Export Flags: 0x00000001
 [Export 433]
 	Full Name: ParticleSystemComponent FX.ZTI_Painted_FXActor.ParticleSystemComponent_0
@@ -3819,7 +3823,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSystemComponent
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000400
-	Serialized data: at 0x000000000002c241 with 0x00000061 Bytes
+	Serialized data: at 0x000000000002c24d with 0x00000061 Bytes
 	Export Flags: 0x00000001
 [Export 434]
 	Full Name: ParticleSystemComponent FX.ZTI_Painted_FXActor.ParticleSystemComponent_1
@@ -3827,7 +3831,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ParticleSystemComponent
 	Outer: ZTI_Painted_FXActor
 	Object Flags: 0x0007000402000400
-	Serialized data: at 0x000000000002c2a2 with 0x00000485 Bytes
+	Serialized data: at 0x000000000002c2ae with 0x00000485 Bytes
 	Export Flags: 0x00000001
 [Export 435]
 	Full Name: ProductAsset_Boost_TA boost_zti.boost_zti.boost_zti
@@ -3836,7 +3840,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Outer: boost_zti
 	Archetype: ProductAsset_Boost_TA_0
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000002c727 with 0x00000064 Bytes
+	Serialized data: at 0x000000000002c733 with 0x00000064 Bytes
 	Export Flags: 0x00000001
 [Export 436]
 	Full Name: ProductAttribute_PaintSettings_TA boost_zti.boost_zti.boost_zti.ProductAttribute_PaintSettings_TA_61
@@ -3844,7 +3848,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ProductAttribute_PaintSettings_TA
 	Outer: boost_zti
 	Object Flags: 0x0007010000000000
-	Serialized data: at 0x0000000000031226 with 0x0000028f Bytes
+	Serialized data: at 0x0000000000031232 with 0x0000028f Bytes
 	Export Flags: 0x00000001
 [Export 438]
 	Full Name: ShakeComponent_X boost_zti.BoostBase.FXActor.ShakeComponent_X_0
@@ -3852,7 +3856,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ShakeComponent_X
 	Outer: FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x000000000002c9ca with 0x0000006d Bytes
+	Serialized data: at 0x000000000002c9d6 with 0x0000006d Bytes
 	Export Flags: 0x00000001
 [Export 439]
 	Full Name: ShakeComponent_X boost_zti.BoostBase.FXActor.ShakeComponent_X_1
@@ -3860,7 +3864,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ShakeComponent_X
 	Outer: FXActor
 	Object Flags: 0x0007000502000400
-	Serialized data: at 0x000000000002ca37 with 0x0000006d Bytes
+	Serialized data: at 0x000000000002ca43 with 0x0000006d Bytes
 	Export Flags: 0x00000001
 [Export 571]
 	Full Name: Texture2D Textures.Clouds_RGB_Soft_T
@@ -3868,7 +3872,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: Textures
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000002caa4 with 0x00000d2c Bytes
+	Serialized data: at 0x000000000002cab0 with 0x00000d2c Bytes
 	Export Flags: 0x00000001
 [Export 572]
 	Full Name: Texture2D Textures.Time_Mask_T
@@ -3876,7 +3880,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: Textures
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000002d7d0 with 0x000007d9 Bytes
+	Serialized data: at 0x000000000002d7dc with 0x000007d9 Bytes
 	Export Flags: 0x00000001
 [Export 576]
 	Full Name: Texture2D Textures.ZTI_Trail_RGB_FB_T
@@ -3884,7 +3888,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: Textures
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000002dfa9 with 0x00000d10 Bytes
+	Serialized data: at 0x000000000002dfb5 with 0x00000d10 Bytes
 	Export Flags: 0x00000001
 [Export 577]
 	Full Name: Texture2D boost_zti.FX_Parents_Textures.BoostShape_RGB
@@ -3892,7 +3896,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: FX_Parents_Textures
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000002ecb9 with 0x000017fb Bytes
+	Serialized data: at 0x000000000002ecc5 with 0x000017fb Bytes
 	Export Flags: 0x00000001
 [Export 581]
 	Full Name: Texture2D boost_zti.LensFlares_Textures.DirtyLens_Pack
@@ -3900,7 +3904,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: LensFlares_Textures
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x00000000000304b4 with 0x00000d1c Bytes
+	Serialized data: at 0x00000000000304c0 with 0x00000d1c Bytes
 	Export Flags: 0x00000001
 
 

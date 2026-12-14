@@ -9,15 +9,15 @@ Licensee Version: 34
 Total Header Size: 0x00008a79 Bytes
 Folder Name: "None"
 Package Flags: 0x0288028d
-Name Count: 284 Name Offset: 0x000002f1
-Export Count: 155 Export Offset: 0x0000279e
-Import Count: 58 Import Offset: 0x00002146
-Depends Offset: 0x00005336
-Import Export Guids Offset: 0x00005336
+Name Count: 328 Name Offset: 0x00000339
+Export Count: 205 Export Offset: 0x00002ced
+Import Count: 60 Import Offset: 0x0000265d
+Depends Offset: 0x00006695
+Import Export Guids Offset: 0x00006695
 Import Guids Count: 0
 Export Guids Count: 0
 Thumbnail Table Offset: 0x00000000
-GUID: 0x96e61d36 0x4a67a858 0x6e1981b9 0x75722504
+GUID: 0x33df73f3 0x43a6b698 0xf6d3849e 0x0bbb63fc
 Generations:
 [0]
 	Export Count: 149
@@ -187,6 +187,10 @@ Generations:
 	Export Count: 155
 	Name Count: 284
 	Net Object Count: 0
+[42]
+	Export Count: 205
+	Name Count: 328
+	Net Object Count: 0
 Engine Version: 10897
 Cooked Content Version: 136
 Compression: ZLIB
@@ -199,14 +203,10 @@ Texture Allocations Texture Types:
 [0]
 	Resolution: [64 x 64]
 	Num Mips: 7
-	Format: DXT5
-	Flags: 1
+	Format: DXT1
+	Flags: 0
 	Exports:
-		[0] Texture2D skin_fuego_flames.body_endo.Endo_Chassis_RGB
-		[1] Texture2D skin_fuego_flames.body_fuego.Body_Fuego_Curvature
-		[2] Texture2D skin_fuego_flames.body_fuego.Body_Fuego_D
-		[3] Texture2D skin_fuego_flames.body_fuego.Chassis_Fuego_RGB
-		[4] Texture2D skin_fuego_flames.skin_fuego_flames.Skin_Fuego_Flames_RGB
+		[0] Texture2D skin_fuego_flames.Skin_Octane_ExampleRust.Skin_Octane_ExampleRust_N
 [1]
 	Resolution: [64 x 64]
 	Num Mips: 7
@@ -215,7 +215,19 @@ Texture Allocations Texture Types:
 	Exports:
 		[0] Texture2D skin_fuego_flames.body_endo.Endo_Chassis_D
 		[1] Texture2D skin_fuego_flames.body_fuego.Chassis_Fuego_D
+		[2] Texture2D skin_fuego_flames.Body_Octane_Textures.T_Octane_BodyTextures
 [2]
+	Resolution: [64 x 64]
+	Num Mips: 7
+	Format: DXT5
+	Flags: 1
+	Exports:
+		[0] Texture2D skin_fuego_flames.body_endo.Endo_Chassis_RGB
+		[1] Texture2D skin_fuego_flames.body_fuego.Body_Fuego_Curvature
+		[2] Texture2D skin_fuego_flames.body_fuego.Body_Fuego_D
+		[3] Texture2D skin_fuego_flames.body_fuego.Chassis_Fuego_RGB
+		[4] Texture2D skin_fuego_flames.skin_fuego_flames.Skin_Fuego_Flames_RGB
+[3]
 	Resolution: [64 x 64]
 	Num Mips: 7
 	Format: DXT5
@@ -223,42 +235,54 @@ Texture Allocations Texture Types:
 	Exports:
 		[0] Texture2D skin_fuego_flames.body_endo.Endo_Chassis_N
 		[1] Texture2D skin_fuego_flames.body_fuego.Chassis_Fuego_N
-Test Data Size: 0x00003667
+[4]
+	Resolution: [64 x 64]
+	Num Mips: 7
+	Format: BC7
+	Flags: 1
+	Exports:
+		[0] Texture2D skin_fuego_flames.body_fuego.T_Fuego_BodyTextures
+Test Data Size: 0x000022e4
 Compressed Chunk Info:
-	Offset: 0x00005045
+	Offset: 0x0000635c
 	[0]
-		Uncompressed Offset: 0x0000000000005336
+		Uncompressed Offset: 0x0000000000006695
 		Uncompressed Size: 0x00122ceb
 		Compressed Offset: 0x0000000000008a79
 		Compressed Size: 0x00046987
 	[1]
-		Uncompressed Offset: 0x0000000000128021
+		Uncompressed Offset: 0x0000000000129380
 		Uncompressed Size: 0x000018f2
 		Compressed Offset: 0x000000000004f400
 		Compressed Size: 0x000005c6
 	[2]
-		Uncompressed Offset: 0x0000000000129913
+		Uncompressed Offset: 0x000000000012ac72
 		Uncompressed Size: 0x00001e99
 		Compressed Offset: 0x000000000004f9c6
 		Compressed Size: 0x0000072b
 	[3]
-		Uncompressed Offset: 0x000000000012b7ac
+		Uncompressed Offset: 0x000000000012cb0b
 		Uncompressed Size: 0x00001a59
 		Compressed Offset: 0x00000000000500f1
 		Compressed Size: 0x0000064c
 	[4]
-		Uncompressed Offset: 0x000000000012d205
+		Uncompressed Offset: 0x000000000012e564
 		Uncompressed Size: 0x00003069
 		Compressed Offset: 0x000000000005073d
 		Compressed Size: 0x00000a94
 	[5]
-		Uncompressed Offset: 0x000000000013026e
+		Uncompressed Offset: 0x00000000001315cd
 		Uncompressed Size: 0x000017aa
 		Compressed Offset: 0x00000000000511d1
 		Compressed Size: 0x000005ef
-Last Block Size: 0x00000008
-Base Header Size: 0x000002f1
-Encrypted Header Size: 0x00008780
+	[6]
+		Uncompressed Offset: 0x0000000000132d77
+		Uncompressed Size: 0x0000768d
+		Compressed Offset: 0x00000000000517c0
+		Compressed Size: 0x000035d2
+Last Block Size: 0x00000000
+Base Header Size: 0x00000339
+Encrypted Header Size: 0x00008740
 
 AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 
@@ -482,7 +506,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 [Name 213] [0x0007001000000000] TAGame
 [Name 214] [0x0007001000000000] TailLightBrightness
 [Name 215] [0x0007001000000000] TailLightColor
-[Name 216] [0x0007000000000000] TC_NormalmapAlpha
+[Name 216] [0x0007001000000000] TC_NormalmapAlpha
 [Name 217] [0x0007001000000000] TC_NormalmapSwizzle
 [Name 218] [0x0007001000000000] Team2_ColorLookup
 [Name 219] [0x0007001000000000] TeamColor
@@ -512,7 +536,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 [Name 243] [0x0007001000000000] TextureParameterValues
 [Name 244] [0x0007001000000000] TextureRenderTargetCube
 [Name 245] [0x0007000000000000] Textures
-[Name 246] [0x0007000000000000] Textures2
+[Name 246] [0x0007001000000000] Textures2
 [Name 247] [0x0007001000000000] Textures3
 [Name 248] [0x0007000000000000] Textures5
 [Name 249] [0x0007001000000000] Textures6
@@ -550,6 +574,50 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 [Name 281] [0x0007001000000000] StateId
 [Name 282] [0x0007001000000000] TrimOverrideTertiaryMetallic
 [Name 283] [0x0007001000000000] Vehicle_Parent_MaterialFunctions
+[Name 284] [0x0007001000000000] BodyTextures_Map
+[Name 285] [0x0007001000000000] bPerPixelCameraVector
+[Name 286] [0x0007001000000000] bSceneTextureRenderBehindTranslucency
+[Name 287] [0x0007001000000000] DefaultG
+[Name 288] [0x0007001000000000] EditorX
+[Name 289] [0x0007001000000000] EditorY
+[Name 290] [0x0007001000000000] F2Control_Mask
+[Name 291] [0x0007001000000000] Finish: Falloff
+[Name 292] [0x0007001000000000] Finish: Strength
+[Name 293] [0x0007001000000000] IsBodyFType
+[Name 294] [0x0007001000000000] Legacy
+[Name 295] [0x0007001000000000] MAT_Vehicle_Plastic_Base
+[Name 296] [0x0007001000000000] MAT_Vehicle_Windshield_Tint
+[Name 297] [0x0007001000000000] MIC_Fuego_Plastic
+[Name 298] [0x0007001000000000] MIC_Fuego_WindowPlastic
+[Name 299] [0x0007001000000000] MIC_Fuego_Windshield
+[Name 300] [0x0007001000000000] Non_FControls
+[Name 301] [0x0007001000000000] NonF2ControlA
+[Name 302] [0x0007001000000000] NonF2ControlB
+[Name 303] [0x0007001000000000] NonF2Type
+[Name 304] [0x0007001000000000] NonFControlA
+[Name 305] [0x0007001000000000] NonFControlB
+[Name 306] [0x0007001000000000] NonFType
+[Name 307] [0x0007001000000000] NormalMap
+[Name 308] [0x0007001000000000] Pepe_Body_D
+[Name 309] [0x0007001000000000] PF_BC7
+[Name 310] [0x0007001000000000] PlasticColor
+[Name 311] [0x0007001000000000] PlasticMap_AO
+[Name 312] [0x0007001000000000] Skin_Octane_ExampleRust
+[Name 313] [0x0007001000000000] Skin_Octane_ExampleRust_N
+[Name 314] [0x0007001000000000] SkinFControls
+[Name 315] [0x0007001000000000] SkinMaskMap'
+[Name 316] [0x0007001000000000] SymmetryNormalAdjustment
+[Name 317] [0x0007001000000000] T_Fuego_BodyTextures
+[Name 318] [0x0007001000000000] T_Octane_BodyTextures
+[Name 319] [0x0007001000000000] TC_BC7
+[Name 320] [0x0007001000000000] TechArt_Only
+[Name 321] [0x0007001000000000] TEXTUREGROUP_Character
+[Name 322] [0x0007001000000000] Textures4
+[Name 323] [0x0007001000000000] Use_UV2
+[Name 324] [0x0007001000000000] UseF2Type
+[Name 325] [0x0007001000000000] UseLegacyFinishAdjustment
+[Name 326] [0x0007001000000000] Vehicle_Parent_Materials02
+[Name 327] [0x0007001000000000] White
 
 
     ~ Exports ~ 
@@ -561,7 +629,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: body_endo
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000012d205 with 0x000004e3 Bytes
+	Serialized data: at 0x000000000012e564 with 0x000004e3 Bytes
 	Export Flags: 0x00000001
 [Export 1]
 	Full Name: Material skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield
@@ -569,7 +637,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Material
 	Outer: Body_Rye
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000013026e with 0x00000978 Bytes
+	Serialized data: at 0x00000000001315cd with 0x00000978 Bytes
 	Export Flags: 0x00000001
 [Export 2]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionScalarParameter_0
@@ -577,7 +645,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006209 with 0x000000c6 Bytes
+	Serialized data: at 0x0000000000007568 with 0x000000c6 Bytes
 	Export Flags: 0x00000001
 [Export 3]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionScalarParameter_1
@@ -585,7 +653,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000062cf with 0x00000098 Bytes
+	Serialized data: at 0x000000000000762e with 0x00000098 Bytes
 	Export Flags: 0x00000001
 [Export 4]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionScalarParameter_2
@@ -593,7 +661,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006367 with 0x000000b4 Bytes
+	Serialized data: at 0x00000000000076c6 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 5]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionScalarParameter_3
@@ -601,7 +669,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000641b with 0x000000b4 Bytes
+	Serialized data: at 0x000000000000777a with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 6]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionScalarParameter_9
@@ -609,7 +677,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000064cf with 0x000000c6 Bytes
+	Serialized data: at 0x000000000000782e with 0x000000c6 Bytes
 	Export Flags: 0x00000001
 [Export 7]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionScalarParameter_0
@@ -617,7 +685,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006595 with 0x00000094 Bytes
+	Serialized data: at 0x00000000000078f4 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 8]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionScalarParameter_6
@@ -625,7 +693,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006629 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000007988 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 9]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionScalarParameter_67
@@ -633,7 +701,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000066bd with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000007a1c with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 10]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionScalarParameter_7
@@ -641,7 +709,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006771 with 0x00000094 Bytes
+	Serialized data: at 0x0000000000007ad0 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 11]
 	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionScalarParameter_73
@@ -649,7 +717,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionScalarParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006805 with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000007b64 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 12]
 	Full Name: MaterialExpressionStaticComponentMaskParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticComponentMaskParameter_0
@@ -657,7 +725,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticComponentMaskParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000068b9 with 0x00000165 Bytes
+	Serialized data: at 0x0000000000007c18 with 0x00000165 Bytes
 	Export Flags: 0x00000001
 [Export 13]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticSwitchParameter_0
@@ -665,7 +733,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006a1e with 0x0000016d Bytes
+	Serialized data: at 0x0000000000007d7d with 0x0000016d Bytes
 	Export Flags: 0x00000001
 [Export 14]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticSwitchParameter_1
@@ -673,7 +741,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006b8b with 0x00000100 Bytes
+	Serialized data: at 0x0000000000007eea with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 15]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticSwitchParameter_2
@@ -681,7 +749,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006c8b with 0x00000120 Bytes
+	Serialized data: at 0x0000000000007fea with 0x00000120 Bytes
 	Export Flags: 0x00000001
 [Export 16]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticSwitchParameter_3
@@ -689,7 +757,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006dab with 0x00000189 Bytes
+	Serialized data: at 0x000000000000810a with 0x00000189 Bytes
 	Export Flags: 0x00000001
 [Export 17]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticSwitchParameter_4
@@ -697,7 +765,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000006f34 with 0x000001e0 Bytes
+	Serialized data: at 0x0000000000008293 with 0x000001e0 Bytes
 	Export Flags: 0x00000001
 [Export 18]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticSwitchParameter_5
@@ -705,7 +773,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000007114 with 0x0000018d Bytes
+	Serialized data: at 0x0000000000008473 with 0x0000018d Bytes
 	Export Flags: 0x00000001
 [Export 19]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionStaticSwitchParameter_8
@@ -713,7 +781,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000072a1 with 0x00000100 Bytes
+	Serialized data: at 0x0000000000008600 with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 20]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_0
@@ -721,7 +789,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000073a1 with 0x00000100 Bytes
+	Serialized data: at 0x0000000000008700 with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 21]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_1
@@ -729,7 +797,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000074a1 with 0x000001c1 Bytes
+	Serialized data: at 0x0000000000008800 with 0x000001c1 Bytes
 	Export Flags: 0x00000001
 [Export 22]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_100
@@ -737,7 +805,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000007662 with 0x00000132 Bytes
+	Serialized data: at 0x00000000000089c1 with 0x00000132 Bytes
 	Export Flags: 0x00000001
 [Export 23]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_101
@@ -745,7 +813,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000007794 with 0x00000119 Bytes
+	Serialized data: at 0x0000000000008af3 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 24]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_102
@@ -753,7 +821,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000078ad with 0x00000100 Bytes
+	Serialized data: at 0x0000000000008c0c with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 25]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_103
@@ -761,7 +829,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000079ad with 0x00000170 Bytes
+	Serialized data: at 0x0000000000008d0c with 0x00000170 Bytes
 	Export Flags: 0x00000001
 [Export 26]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_104
@@ -769,7 +837,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000007b1d with 0x00000132 Bytes
+	Serialized data: at 0x0000000000008e7c with 0x00000132 Bytes
 	Export Flags: 0x00000001
 [Export 27]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_105
@@ -777,7 +845,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000007c4f with 0x00000119 Bytes
+	Serialized data: at 0x0000000000008fae with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 28]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_106
@@ -785,7 +853,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000007d68 with 0x00000119 Bytes
+	Serialized data: at 0x00000000000090c7 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 29]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_107
@@ -793,7 +861,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000007e81 with 0x000001dd Bytes
+	Serialized data: at 0x00000000000091e0 with 0x000001dd Bytes
 	Export Flags: 0x00000001
 [Export 30]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_108
@@ -801,7 +869,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000805e with 0x00000100 Bytes
+	Serialized data: at 0x00000000000093bd with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 31]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_109
@@ -809,7 +877,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000815e with 0x00000119 Bytes
+	Serialized data: at 0x00000000000094bd with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 32]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_110
@@ -817,7 +885,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008277 with 0x00000119 Bytes
+	Serialized data: at 0x00000000000095d6 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 33]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_112
@@ -825,7 +893,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008390 with 0x00000186 Bytes
+	Serialized data: at 0x00000000000096ef with 0x00000186 Bytes
 	Export Flags: 0x00000001
 [Export 34]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_113
@@ -833,7 +901,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008516 with 0x00000119 Bytes
+	Serialized data: at 0x0000000000009875 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 35]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_114
@@ -841,7 +909,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000862f with 0x000001e0 Bytes
+	Serialized data: at 0x000000000000998e with 0x000001e0 Bytes
 	Export Flags: 0x00000001
 [Export 36]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_115
@@ -849,7 +917,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000880f with 0x000001a8 Bytes
+	Serialized data: at 0x0000000000009b6e with 0x000001a8 Bytes
 	Export Flags: 0x00000001
 [Export 37]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_116
@@ -857,7 +925,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000000089b7 with 0x00000100 Bytes
+	Serialized data: at 0x0000000000009d16 with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 38]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_117
@@ -865,7 +933,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008ab7 with 0x00000100 Bytes
+	Serialized data: at 0x0000000000009e16 with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 39]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_118
@@ -873,7 +941,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008bb7 with 0x0000012c Bytes
+	Serialized data: at 0x0000000000009f16 with 0x0000012c Bytes
 	Export Flags: 0x00000001
 [Export 40]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_119
@@ -881,7 +949,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008ce3 with 0x00000119 Bytes
+	Serialized data: at 0x000000000000a042 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 41]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_120
@@ -889,7 +957,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008dfc with 0x00000100 Bytes
+	Serialized data: at 0x000000000000a15b with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 42]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_121
@@ -897,7 +965,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000008efc with 0x00000119 Bytes
+	Serialized data: at 0x000000000000a25b with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 43]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_122
@@ -905,7 +973,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009015 with 0x0000012d Bytes
+	Serialized data: at 0x000000000000a374 with 0x0000012d Bytes
 	Export Flags: 0x00000001
 [Export 44]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_123
@@ -913,7 +981,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009142 with 0x00000119 Bytes
+	Serialized data: at 0x000000000000a4a1 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 45]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_124
@@ -921,7 +989,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000925b with 0x00000119 Bytes
+	Serialized data: at 0x000000000000a5ba with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 46]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_125
@@ -929,7 +997,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009374 with 0x00000132 Bytes
+	Serialized data: at 0x000000000000a6d3 with 0x00000132 Bytes
 	Export Flags: 0x00000001
 [Export 48]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_2
@@ -937,7 +1005,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000951e with 0x00000100 Bytes
+	Serialized data: at 0x000000000000a87d with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 49]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_3
@@ -945,7 +1013,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000961e with 0x00000231 Bytes
+	Serialized data: at 0x000000000000a97d with 0x00000231 Bytes
 	Export Flags: 0x00000001
 [Export 50]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_5
@@ -953,7 +1021,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000984f with 0x00000231 Bytes
+	Serialized data: at 0x000000000000abae with 0x00000231 Bytes
 	Export Flags: 0x00000001
 [Export 51]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_95
@@ -961,7 +1029,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009a80 with 0x00000119 Bytes
+	Serialized data: at 0x000000000000addf with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 52]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_96
@@ -969,7 +1037,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009b99 with 0x00000119 Bytes
+	Serialized data: at 0x000000000000aef8 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 53]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_97
@@ -977,7 +1045,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009cb2 with 0x00000119 Bytes
+	Serialized data: at 0x000000000000b011 with 0x00000119 Bytes
 	Export Flags: 0x00000001
 [Export 54]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_98
@@ -985,7 +1053,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009dcb with 0x00000170 Bytes
+	Serialized data: at 0x000000000000b12a with 0x00000170 Bytes
 	Export Flags: 0x00000001
 [Export 55]
 	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticSwitchParameter_99
@@ -993,7 +1061,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticSwitchParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x0000000000009f3b with 0x00000100 Bytes
+	Serialized data: at 0x000000000000b29a with 0x00000100 Bytes
 	Export Flags: 0x00000001
 [Export 56]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionTextureSampleParameter2D_0
@@ -1001,7 +1069,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000a03b with 0x000000d6 Bytes
+	Serialized data: at 0x000000000000b39a with 0x000000d6 Bytes
 	Export Flags: 0x00000001
 [Export 57]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionTextureSampleParameter2D_1
@@ -1009,7 +1077,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000a111 with 0x000000d8 Bytes
+	Serialized data: at 0x000000000000b470 with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 58]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionTextureSampleParameter2D_2
@@ -1017,7 +1085,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000a1e9 with 0x000000cd Bytes
+	Serialized data: at 0x000000000000b548 with 0x000000cd Bytes
 	Export Flags: 0x00000001
 [Export 59]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionTextureSampleParameter2D_3
@@ -1025,7 +1093,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000a2b6 with 0x000000cd Bytes
+	Serialized data: at 0x000000000000b615 with 0x000000cd Bytes
 	Export Flags: 0x00000001
 [Export 60]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionTextureSampleParameter2D_4
@@ -1033,7 +1101,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000a383 with 0x000000b4 Bytes
+	Serialized data: at 0x000000000000b6e2 with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 61]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionTextureSampleParameter2D_5
@@ -1041,7 +1109,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000a437 with 0x00000123 Bytes
+	Serialized data: at 0x000000000000b796 with 0x00000123 Bytes
 	Export Flags: 0x00000001
 [Export 62]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_36
@@ -1049,7 +1117,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e0b4 with 0x000000d8 Bytes
+	Serialized data: at 0x000000000012f413 with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 63]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_37
@@ -1057,7 +1125,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e18c with 0x000000ad Bytes
+	Serialized data: at 0x000000000012f4eb with 0x000000ad Bytes
 	Export Flags: 0x00000001
 [Export 64]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_38
@@ -1065,7 +1133,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e239 with 0x000000f1 Bytes
+	Serialized data: at 0x000000000012f598 with 0x000000f1 Bytes
 	Export Flags: 0x00000001
 [Export 65]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_39
@@ -1073,7 +1141,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e32a with 0x000000d8 Bytes
+	Serialized data: at 0x000000000012f689 with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 66]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_40
@@ -1081,7 +1149,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e402 with 0x00000094 Bytes
+	Serialized data: at 0x000000000012f761 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 67]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_41
@@ -1089,7 +1157,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e496 with 0x000000ad Bytes
+	Serialized data: at 0x000000000012f7f5 with 0x000000ad Bytes
 	Export Flags: 0x00000001
 [Export 68]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_42
@@ -1097,7 +1165,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e543 with 0x00000094 Bytes
+	Serialized data: at 0x000000000012f8a2 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 69]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_43
@@ -1105,7 +1173,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e5d7 with 0x00000094 Bytes
+	Serialized data: at 0x000000000012f936 with 0x00000094 Bytes
 	Export Flags: 0x00000001
 [Export 70]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_44
@@ -1113,7 +1181,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e66b with 0x000000d8 Bytes
+	Serialized data: at 0x000000000012f9ca with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 71]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_45
@@ -1121,7 +1189,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e743 with 0x000000d8 Bytes
+	Serialized data: at 0x000000000012faa2 with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 72]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_46
@@ -1129,7 +1197,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e81b with 0x000000d8 Bytes
+	Serialized data: at 0x000000000012fb7a with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 73]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_47
@@ -1137,7 +1205,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e8f3 with 0x000000d8 Bytes
+	Serialized data: at 0x000000000012fc52 with 0x000000d8 Bytes
 	Export Flags: 0x00000001
 [Export 75]
 	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureSampleParameter2D_55
@@ -1145,7 +1213,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureSampleParameter2D
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012e9cb with 0x000000b4 Bytes
+	Serialized data: at 0x000000000012fd2a with 0x000000b4 Bytes
 	Export Flags: 0x00000001
 [Export 76]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_0
@@ -1153,7 +1221,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b09e with 0x000000c8 Bytes
+	Serialized data: at 0x000000000000c3fd with 0x000000c8 Bytes
 	Export Flags: 0x00000001
 [Export 77]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_1
@@ -1161,7 +1229,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b166 with 0x000000c8 Bytes
+	Serialized data: at 0x000000000000c4c5 with 0x000000c8 Bytes
 	Export Flags: 0x00000001
 [Export 78]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_2
@@ -1169,7 +1237,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b22e with 0x000000c8 Bytes
+	Serialized data: at 0x000000000000c58d with 0x000000c8 Bytes
 	Export Flags: 0x00000001
 [Export 79]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_3
@@ -1177,7 +1245,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b2f6 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000000c655 with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 80]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_4
@@ -1185,7 +1253,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b39e with 0x000000cf Bytes
+	Serialized data: at 0x000000000000c6fd with 0x000000cf Bytes
 	Export Flags: 0x00000001
 [Export 81]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_5
@@ -1193,7 +1261,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b46d with 0x000000a8 Bytes
+	Serialized data: at 0x000000000000c7cc with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 82]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_6
@@ -1201,7 +1269,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b515 with 0x000000cf Bytes
+	Serialized data: at 0x000000000000c874 with 0x000000cf Bytes
 	Export Flags: 0x00000001
 [Export 83]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_7
@@ -1209,7 +1277,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b5e4 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000000c943 with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 84]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_8
@@ -1217,7 +1285,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b68c with 0x000000cf Bytes
+	Serialized data: at 0x000000000000c9eb with 0x000000cf Bytes
 	Export Flags: 0x00000001
 [Export 85]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.body_endo.MAT_NewWorldChassis.MaterialExpressionVectorParameter_9
@@ -1225,7 +1293,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_NewWorldChassis
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b75b with 0x000000a8 Bytes
+	Serialized data: at 0x000000000000caba with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 86]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_2
@@ -1233,7 +1301,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012a2df with 0x000000a8 Bytes
+	Serialized data: at 0x000000000012b63e with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 87]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_23
@@ -1241,7 +1309,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b8ab with 0x000000a8 Bytes
+	Serialized data: at 0x000000000000cc0a with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 88]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_24
@@ -1249,7 +1317,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b953 with 0x000000a8 Bytes
+	Serialized data: at 0x000000000000ccb2 with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 89]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_25
@@ -1257,7 +1325,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000b9fb with 0x000000a8 Bytes
+	Serialized data: at 0x000000000000cd5a with 0x000000a8 Bytes
 	Export Flags: 0x00000001
 [Export 90]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_26
@@ -1265,7 +1333,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000baa3 with 0x0000010c Bytes
+	Serialized data: at 0x000000000000ce02 with 0x0000010c Bytes
 	Export Flags: 0x00000001
 [Export 91]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_27
@@ -1273,7 +1341,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000bbaf with 0x0000010c Bytes
+	Serialized data: at 0x000000000000cf0e with 0x0000010c Bytes
 	Export Flags: 0x00000001
 [Export 92]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_28
@@ -1281,7 +1349,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000bcbb with 0x000000f4 Bytes
+	Serialized data: at 0x000000000000d01a with 0x000000f4 Bytes
 	Export Flags: 0x00000001
 [Export 93]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_29
@@ -1289,7 +1357,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000bdaf with 0x000000f4 Bytes
+	Serialized data: at 0x000000000000d10e with 0x000000f4 Bytes
 	Export Flags: 0x00000001
 [Export 94]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_48
@@ -1297,7 +1365,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000bea3 with 0x00000145 Bytes
+	Serialized data: at 0x000000000000d202 with 0x00000145 Bytes
 	Export Flags: 0x00000001
 [Export 95]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_49
@@ -1305,7 +1373,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000bfe8 with 0x0000012c Bytes
+	Serialized data: at 0x000000000000d347 with 0x0000012c Bytes
 	Export Flags: 0x00000001
 [Export 96]
 	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionVectorParameter_50
@@ -1313,7 +1381,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionVectorParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000000c114 with 0x00000114 Bytes
+	Serialized data: at 0x000000000000d473 with 0x00000114 Bytes
 	Export Flags: 0x00000001
 [Export 97]
 	Full Name: MaterialInstanceConstant skin_fuego_flames.body_fuego.MIC_Fuego_Chassis
@@ -1321,7 +1389,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: body_fuego
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x000000000012ea7f with 0x00000769 Bytes
+	Serialized data: at 0x000000000012fdde with 0x00000769 Bytes
 	Export Flags: 0x00000001
 [Export 98]
 	Full Name: MaterialInstanceConstant skin_fuego_flames.skin_fuego_flames.MIC_Fuego_Flames
@@ -1329,21 +1397,21 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialInstanceConstant
 	Outer: skin_fuego_flames
 	Object Flags: 0x000f000500000000
-	Serialized data: at 0x0000000000130be6 with 0x00000e32 Bytes
+	Serialized data: at 0x0000000000131f45 with 0x00000e32 Bytes
 	Export Flags: 0x00000001
 [Export 100]
 	Full Name: ObjectReferencer skin_fuego_flames.StandaloneSeekFreeReferencer
 	Name: StandaloneSeekFreeReferencer
 	Class: ObjectReferencer
 	Object Flags: 0x0007000000000000
-	Serialized data: at 0x000000000000d78f with 0x0000002c Bytes
+	Serialized data: at 0x000000000000eaee with 0x0000002c Bytes
 	Export Flags: 0x00000000
 [Export 102]
 	Full Name: Package skin_fuego_flames.body_endo
 	Name: body_endo
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000000d7c7 with 0x0000000c Bytes
+	Serialized data: at 0x000000000000eb26 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -1352,7 +1420,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: body_fuego
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000000d7d3 with 0x0000000c Bytes
+	Serialized data: at 0x000000000000eb32 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -1361,7 +1429,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: Body_Rye
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000000d7f7 with 0x0000000c Bytes
+	Serialized data: at 0x000000000000eb56 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -1370,7 +1438,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: skin_fuego_flames
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000000d863 with 0x0000000c Bytes
+	Serialized data: at 0x000000000000ebc2 with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x20000005
@@ -1379,7 +1447,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Name: skin_fuego_flames_SF
 	Class: Package
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000000d86f with 0x0000000c Bytes
+	Serialized data: at 0x000000000000ebce with 0x0000000c Bytes
 	Export Flags: 0x00000001
 	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
 	Package Flags: 0x0288000d
@@ -1390,7 +1458,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Outer: skin_fuego_flames
 	Archetype: ProductAsset_Skin_TA_0
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000013001a with 0x000001a0 Bytes
+	Serialized data: at 0x0000000000132d77 with 0x00000380 Bytes
 	Export Flags: 0x00000001
 [Export 122]
 	Full Name: ProductAssetReferenceBody_TA skin_fuego_flames.skin_fuego_flames.skin_fuego_flames.ProductAssetReferenceBody_TA_0
@@ -1398,7 +1466,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: ProductAssetReferenceBody_TA
 	Outer: skin_fuego_flames
 	Object Flags: 0x0007000400000000
-	Serialized data: at 0x000000000000da67 with 0x00000028 Bytes
+	Serialized data: at 0x000000000000edc6 with 0x00000028 Bytes
 	Export Flags: 0x00000001
 [Export 126]
 	Full Name: Texture2D skin_fuego_flames.body_endo.Endo_Chassis_D
@@ -1406,7 +1474,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_endo
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000000f4b6 with 0x00000d10 Bytes
+	Serialized data: at 0x0000000000010815 with 0x00000d10 Bytes
 	Export Flags: 0x00000001
 [Export 127]
 	Full Name: Texture2D skin_fuego_flames.body_endo.Endo_Chassis_N
@@ -1414,7 +1482,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_endo
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x00000000000101c6 with 0x00001885 Bytes
+	Serialized data: at 0x0000000000011525 with 0x00001885 Bytes
 	Export Flags: 0x00000001
 [Export 128]
 	Full Name: Texture2D skin_fuego_flames.body_endo.Endo_Chassis_RGB
@@ -1422,7 +1490,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_endo
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x0000000000011a4b with 0x000017f0 Bytes
+	Serialized data: at 0x0000000000012daa with 0x000017f0 Bytes
 	Export Flags: 0x00000001
 [Export 129]
 	Full Name: Texture2D skin_fuego_flames.body_fuego.Body_Fuego_Curvature
@@ -1430,7 +1498,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_fuego
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x000000000001323b with 0x000017c8 Bytes
+	Serialized data: at 0x000000000001459a with 0x000017c8 Bytes
 	Export Flags: 0x00000001
 [Export 130]
 	Full Name: Texture2D skin_fuego_flames.body_fuego.Body_Fuego_D
@@ -1438,7 +1506,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_fuego
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x0000000000014a03 with 0x000017c8 Bytes
+	Serialized data: at 0x0000000000015d62 with 0x000017c8 Bytes
 	Export Flags: 0x00000001
 [Export 131]
 	Full Name: Texture2D skin_fuego_flames.body_fuego.Chassis_Fuego_D
@@ -1446,7 +1514,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_fuego
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x00000000000161cb with 0x00000d2c Bytes
+	Serialized data: at 0x000000000001752a with 0x00000d2c Bytes
 	Export Flags: 0x00000001
 [Export 132]
 	Full Name: Texture2D skin_fuego_flames.body_fuego.Chassis_Fuego_N
@@ -1454,7 +1522,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_fuego
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x0000000000016ef7 with 0x000018a1 Bytes
+	Serialized data: at 0x0000000000018256 with 0x000018a1 Bytes
 	Export Flags: 0x00000001
 [Export 133]
 	Full Name: Texture2D skin_fuego_flames.body_fuego.Chassis_Fuego_RGB
@@ -1462,7 +1530,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: body_fuego
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x0000000000018798 with 0x000017e4 Bytes
+	Serialized data: at 0x0000000000019af7 with 0x000017e4 Bytes
 	Export Flags: 0x00000001
 [Export 142]
 	Full Name: Texture2D skin_fuego_flames.skin_fuego_flames.Skin_Fuego_Flames_RGB
@@ -1470,7 +1538,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: Texture2D
 	Outer: skin_fuego_flames
 	Object Flags: 0x000f000400000000
-	Serialized data: at 0x00000000000232bd with 0x000017c8 Bytes
+	Serialized data: at 0x000000000002461c with 0x000017c8 Bytes
 	Export Flags: 0x00000001
 [Export 149]
 	Full Name: MaterialExpressionStaticBoolParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionStaticBoolParameter_0
@@ -1478,7 +1546,7 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionStaticBoolParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x000000000012b1b9 with 0x00000098 Bytes
+	Serialized data: at 0x000000000012c518 with 0x00000098 Bytes
 	Export Flags: 0x00000001
 [Export 150]
 	Full Name: MaterialExpressionTextureObjectParameter skin_fuego_flames.Body_Rye.MAT_Body_NewWindshield.MaterialExpressionTextureObjectParameter_0
@@ -1486,7 +1554,410 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: MaterialExpressionTextureObjectParameter
 	Outer: MAT_Body_NewWindshield
 	Object Flags: 0x0007000100000000
-	Serialized data: at 0x00000000001301ba with 0x000000b4 Bytes
+	Serialized data: at 0x0000000000131519 with 0x000000b4 Bytes
+	Export Flags: 0x00000001
+[Export 155]
+	Full Name: Material skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base
+	Name: MAT_Vehicle_Plastic_Base
+	Class: Material
+	Outer: Vehicle_Parent_Materials02
+	Object Flags: 0x000f000500000000
+	Serialized data: at 0x00000000001330f7 with 0x00000527 Bytes
+	Export Flags: 0x00000001
+[Export 156]
+	Full Name: Material skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Windshield_Tint
+	Name: MAT_Vehicle_Windshield_Tint
+	Class: Material
+	Outer: Vehicle_Parent_Materials02
+	Object Flags: 0x000f000500000000
+	Serialized data: at 0x000000000013361e with 0x000005c5 Bytes
+	Export Flags: 0x00000001
+[Export 157]
+	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionScalarParameter_0
+	Name: MaterialExpressionScalarParameter_0
+	Class: MaterialExpressionScalarParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000133be3 with 0x000000b4 Bytes
+	Export Flags: 0x00000001
+[Export 158]
+	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionScalarParameter_1
+	Name: MaterialExpressionScalarParameter_1
+	Class: MaterialExpressionScalarParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000133c97 with 0x000000b4 Bytes
+	Export Flags: 0x00000001
+[Export 159]
+	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionScalarParameter_2
+	Name: MaterialExpressionScalarParameter_2
+	Class: MaterialExpressionScalarParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000133d4b with 0x00000094 Bytes
+	Export Flags: 0x00000001
+[Export 160]
+	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionScalarParameter_3
+	Name: MaterialExpressionScalarParameter_3
+	Class: MaterialExpressionScalarParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000133ddf with 0x00000094 Bytes
+	Export Flags: 0x00000001
+[Export 161]
+	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionScalarParameter_5
+	Name: MaterialExpressionScalarParameter_5
+	Class: MaterialExpressionScalarParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000133e73 with 0x00000094 Bytes
+	Export Flags: 0x00000001
+[Export 162]
+	Full Name: MaterialExpressionScalarParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionScalarParameter_6
+	Name: MaterialExpressionScalarParameter_6
+	Class: MaterialExpressionScalarParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000133f07 with 0x00000094 Bytes
+	Export Flags: 0x00000001
+[Export 163]
+	Full Name: MaterialExpressionStaticComponentMaskParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticComponentMaskParameter_0
+	Name: MaterialExpressionStaticComponentMaskParameter_0
+	Class: MaterialExpressionStaticComponentMaskParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000133f9b with 0x00000145 Bytes
+	Export Flags: 0x00000001
+[Export 164]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_0
+	Name: MaterialExpressionStaticSwitchParameter_0
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001340e0 with 0x000001f1 Bytes
+	Export Flags: 0x00000001
+[Export 165]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_1
+	Name: MaterialExpressionStaticSwitchParameter_1
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001342d1 with 0x000001f9 Bytes
+	Export Flags: 0x00000001
+[Export 166]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_10
+	Name: MaterialExpressionStaticSwitchParameter_10
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001344ca with 0x00000100 Bytes
+	Export Flags: 0x00000001
+[Export 167]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_124
+	Name: MaterialExpressionStaticSwitchParameter_124
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001345ca with 0x00000100 Bytes
+	Export Flags: 0x00000001
+[Export 168]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_13
+	Name: MaterialExpressionStaticSwitchParameter_13
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001346ca with 0x00000100 Bytes
+	Export Flags: 0x00000001
+[Export 169]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_14
+	Name: MaterialExpressionStaticSwitchParameter_14
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001347ca with 0x00000100 Bytes
+	Export Flags: 0x00000001
+[Export 170]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_15
+	Name: MaterialExpressionStaticSwitchParameter_15
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001348ca with 0x000001f9 Bytes
+	Export Flags: 0x00000001
+[Export 171]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_16
+	Name: MaterialExpressionStaticSwitchParameter_16
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000134ac3 with 0x00000100 Bytes
+	Export Flags: 0x00000001
+[Export 172]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_18
+	Name: MaterialExpressionStaticSwitchParameter_18
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000134bc3 with 0x00000100 Bytes
+	Export Flags: 0x00000001
+[Export 173]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_2
+	Name: MaterialExpressionStaticSwitchParameter_2
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000134cc3 with 0x00000119 Bytes
+	Export Flags: 0x00000001
+[Export 174]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_3
+	Name: MaterialExpressionStaticSwitchParameter_3
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000134ddc with 0x00000243 Bytes
+	Export Flags: 0x00000001
+[Export 175]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_4
+	Name: MaterialExpressionStaticSwitchParameter_4
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x000000000013501f with 0x000001a9 Bytes
+	Export Flags: 0x00000001
+[Export 176]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_5
+	Name: MaterialExpressionStaticSwitchParameter_5
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001351c8 with 0x000001f9 Bytes
+	Export Flags: 0x00000001
+[Export 177]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_6
+	Name: MaterialExpressionStaticSwitchParameter_6
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x00000000001353c1 with 0x00000170 Bytes
+	Export Flags: 0x00000001
+[Export 178]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_7
+	Name: MaterialExpressionStaticSwitchParameter_7
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135531 with 0x000001e1 Bytes
+	Export Flags: 0x00000001
+[Export 179]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_8
+	Name: MaterialExpressionStaticSwitchParameter_8
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135712 with 0x00000100 Bytes
+	Export Flags: 0x00000001
+[Export 180]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionStaticSwitchParameter_9
+	Name: MaterialExpressionStaticSwitchParameter_9
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135812 with 0x000001f9 Bytes
+	Export Flags: 0x00000001
+[Export 181]
+	Full Name: MaterialExpressionStaticSwitchParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Windshield_Tint.MaterialExpressionStaticSwitchParameter_5
+	Name: MaterialExpressionStaticSwitchParameter_5
+	Class: MaterialExpressionStaticSwitchParameter
+	Outer: MAT_Vehicle_Windshield_Tint
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135a0b with 0x00000196 Bytes
+	Export Flags: 0x00000001
+[Export 182]
+	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionTextureSampleParameter2D_1
+	Name: MaterialExpressionTextureSampleParameter2D_1
+	Class: MaterialExpressionTextureSampleParameter2D
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135ba1 with 0x00000189 Bytes
+	Export Flags: 0x00000001
+[Export 183]
+	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionTextureSampleParameter2D_2
+	Name: MaterialExpressionTextureSampleParameter2D_2
+	Class: MaterialExpressionTextureSampleParameter2D
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135d2a with 0x00000094 Bytes
+	Export Flags: 0x00000001
+[Export 184]
+	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionTextureSampleParameter2D_3
+	Name: MaterialExpressionTextureSampleParameter2D_3
+	Class: MaterialExpressionTextureSampleParameter2D
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135dbe with 0x00000094 Bytes
+	Export Flags: 0x00000001
+[Export 185]
+	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionTextureSampleParameter2D_37
+	Name: MaterialExpressionTextureSampleParameter2D_37
+	Class: MaterialExpressionTextureSampleParameter2D
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135e52 with 0x00000138 Bytes
+	Export Flags: 0x00000001
+[Export 186]
+	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Windshield_Tint.MaterialExpressionTextureSampleParameter2D_1
+	Name: MaterialExpressionTextureSampleParameter2D_1
+	Class: MaterialExpressionTextureSampleParameter2D
+	Outer: MAT_Vehicle_Windshield_Tint
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000135f8a with 0x000000ce Bytes
+	Export Flags: 0x00000001
+[Export 187]
+	Full Name: MaterialExpressionTextureSampleParameter2D skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Windshield_Tint.MaterialExpressionTextureSampleParameter2D_2
+	Name: MaterialExpressionTextureSampleParameter2D_2
+	Class: MaterialExpressionTextureSampleParameter2D
+	Outer: MAT_Vehicle_Windshield_Tint
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136058 with 0x000000cc Bytes
+	Export Flags: 0x00000001
+[Export 188]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_1
+	Name: MaterialExpressionVectorParameter_1
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136124 with 0x0000010c Bytes
+	Export Flags: 0x00000001
+[Export 189]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_2
+	Name: MaterialExpressionVectorParameter_2
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136230 with 0x000000f4 Bytes
+	Export Flags: 0x00000001
+[Export 190]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_26
+	Name: MaterialExpressionVectorParameter_26
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136324 with 0x0000010c Bytes
+	Export Flags: 0x00000001
+[Export 191]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_3
+	Name: MaterialExpressionVectorParameter_3
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136430 with 0x000000f4 Bytes
+	Export Flags: 0x00000001
+[Export 192]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_4
+	Name: MaterialExpressionVectorParameter_4
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136524 with 0x000000f4 Bytes
+	Export Flags: 0x00000001
+[Export 193]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_5
+	Name: MaterialExpressionVectorParameter_5
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136618 with 0x000000f4 Bytes
+	Export Flags: 0x00000001
+[Export 194]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_8
+	Name: MaterialExpressionVectorParameter_8
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x000000000013670c with 0x0000010c Bytes
+	Export Flags: 0x00000001
+[Export 195]
+	Full Name: MaterialExpressionVectorParameter skin_fuego_flames.Vehicle_Parent_Materials02.MAT_Vehicle_Plastic_Base.MaterialExpressionVectorParameter_9
+	Name: MaterialExpressionVectorParameter_9
+	Class: MaterialExpressionVectorParameter
+	Outer: MAT_Vehicle_Plastic_Base
+	Object Flags: 0x0007000100000000
+	Serialized data: at 0x0000000000136818 with 0x0000010c Bytes
+	Export Flags: 0x00000001
+[Export 196]
+	Full Name: MaterialInstanceConstant skin_fuego_flames.body_fuego.MIC_Fuego_Plastic
+	Name: MIC_Fuego_Plastic
+	Class: MaterialInstanceConstant
+	Outer: body_fuego
+	Object Flags: 0x000f000400000000
+	Serialized data: at 0x0000000000136924 with 0x00000345 Bytes
+	Export Flags: 0x00000001
+[Export 197]
+	Full Name: MaterialInstanceConstant skin_fuego_flames.body_fuego.MIC_Fuego_WindowPlastic
+	Name: MIC_Fuego_WindowPlastic
+	Class: MaterialInstanceConstant
+	Outer: body_fuego
+	Object Flags: 0x000f000400000000
+	Serialized data: at 0x0000000000136c69 with 0x000002d1 Bytes
+	Export Flags: 0x00000001
+[Export 198]
+	Full Name: MaterialInstanceConstant skin_fuego_flames.body_fuego.MIC_Fuego_Windshield
+	Name: MIC_Fuego_Windshield
+	Class: MaterialInstanceConstant
+	Outer: body_fuego
+	Object Flags: 0x000f000400000000
+	Serialized data: at 0x0000000000136f3a with 0x000001b1 Bytes
+	Export Flags: 0x00000001
+[Export 199]
+	Full Name: Package skin_fuego_flames.Body_Octane_Textures
+	Name: Body_Octane_Textures
+	Class: Package
+	Object Flags: 0x0007000400000000
+	Serialized data: at 0x00000000001370eb with 0x0000000c Bytes
+	Export Flags: 0x00000001
+	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
+	Package Flags: 0x20000005
+[Export 200]
+	Full Name: Package skin_fuego_flames.Skin_Octane_ExampleRust
+	Name: Skin_Octane_ExampleRust
+	Class: Package
+	Object Flags: 0x0007000400000000
+	Serialized data: at 0x00000000001370f7 with 0x0000000c Bytes
+	Export Flags: 0x00000001
+	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
+	Package Flags: 0x20000005
+[Export 201]
+	Full Name: Package skin_fuego_flames.Vehicle_Parent_Materials02
+	Name: Vehicle_Parent_Materials02
+	Class: Package
+	Object Flags: 0x0007000400000000
+	Serialized data: at 0x0000000000137103 with 0x0000000c Bytes
+	Export Flags: 0x00000001
+	Package GUID: 0x00000000 0x00000000 0x00000000 0x00000000
+	Package Flags: 0x20000005
+[Export 202]
+	Full Name: Texture2D skin_fuego_flames.body_fuego.T_Fuego_BodyTextures
+	Name: T_Fuego_BodyTextures
+	Class: Texture2D
+	Outer: body_fuego
+	Object Flags: 0x000f000400000000
+	Serialized data: at 0x000000000013710f with 0x00001818 Bytes
+	Export Flags: 0x00000001
+[Export 203]
+	Full Name: Texture2D skin_fuego_flames.Body_Octane_Textures.T_Octane_BodyTextures
+	Name: T_Octane_BodyTextures
+	Class: Texture2D
+	Outer: Body_Octane_Textures
+	Object Flags: 0x000f000400000000
+	Serialized data: at 0x0000000000138927 with 0x00000d10 Bytes
+	Export Flags: 0x00000001
+[Export 204]
+	Full Name: Texture2D skin_fuego_flames.Skin_Octane_ExampleRust.Skin_Octane_ExampleRust_N
+	Name: Skin_Octane_ExampleRust_N
+	Class: Texture2D
+	Outer: Skin_Octane_ExampleRust
+	Object Flags: 0x000f000400000000
+	Serialized data: at 0x0000000000139637 with 0x00000dcd Bytes
 	Export Flags: 0x00000001
 
 
@@ -1607,11 +2078,6 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 [Import 26]
 	Full Name: Package Body_Backfire_Textures
 	Name: Body_Backfire_Textures
-	Class: Package
-	Class Package: Core
-[Import 27]
-	Full Name: Package Body_Octane_Textures
-	Name: Body_Octane_Textures
 	Class: Package
 	Class Package: Core
 [Import 28]
@@ -1782,3 +2248,15 @@ AES: x99rEyUqzHFHu1HJitfjS3/lALd/pfqyk+LyTmsX53k=
 	Class: TextureRenderTargetCube
 	Class Package: Engine
 	Outer: Grass_Textures
+[Import 58]
+	Full Name: Texture2D Body_Octane_Textures.Pepe_Body_D
+	Name: Pepe_Body_D
+	Class: Texture2D
+	Class Package: Engine
+	Outer: Body_Octane_Textures
+[Import 59]
+	Full Name: Texture2D Vehicle_Parent_Textures.White
+	Name: White
+	Class: Texture2D
+	Class Package: Engine
+	Outer: Vehicle_Parent_Textures
