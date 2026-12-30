@@ -36,6 +36,8 @@ This info includes:
 - Folder
 - Package
 - AES key for the package
+## [hitbox.csv](hitbox.csv)
+CSV file with every body with its hitbox next to it.
 ## [maps.csv](maps.csv)
 CSV file with info about every maps.
 This info includes:
